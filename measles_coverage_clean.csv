@@ -1,0 +1,4291 @@
+"Country","Year","mcv1_coverage","mcv2_coverage","drop_out_gap"
+"Afghanistan",2021,63,44,19
+"Afghanistan",2020,66,43,23
+"Afghanistan",2019,64,41,23
+"Afghanistan",2018,71,49,22
+"Afghanistan",2017,67,40,27
+"Afghanistan",2016,64,40,24
+"Afghanistan",2015,62,42,20
+"Afghanistan",2014,60,44,16
+"Afghanistan",2013,57,38,19
+"Afghanistan",2012,59,33,26
+"Afghanistan",2011,64,31,33
+"Afghanistan",2010,62,29,33
+"Afghanistan",2009,60,24,36
+"Afghanistan",2008,59,23,36
+"Afghanistan",2007,55,4,51
+"Afghanistan",2006,53,18,35
+"Afghanistan",2005,50,9,41
+"Afghanistan",2004,48,2,46
+"Afghanistan",2003,39,0,0
+"Afghanistan",2002,35,0,0
+"Afghanistan",2001,37,0,0
+"Afghanistan",2000,27,0,0
+"Albania",2021,87,92,-5
+"Albania",2020,91,94,-3
+"Albania",2019,95,96,-1
+"Albania",2018,94,96,-2
+"Albania",2017,96,98,-2
+"Albania",2016,96,98,-2
+"Albania",2015,97,98,-1
+"Albania",2014,98,98,0
+"Albania",2013,99,99,0
+"Albania",2012,98,99,-1
+"Albania",2011,99,99,0
+"Albania",2010,99,98,1
+"Albania",2009,97,98,-1
+"Albania",2008,98,98,0
+"Albania",2007,97,95,2
+"Albania",2006,95,94,1
+"Albania",2005,97,97,0
+"Albania",2004,96,96,0
+"Albania",2003,93,93,0
+"Albania",2002,96,93,3
+"Albania",2001,95,90,5
+"Albania",2000,95,0,0
+"Algeria",2021,80,77,3
+"Algeria",2020,80,77,3
+"Algeria",2019,80,77,3
+"Algeria",2018,80,77,3
+"Algeria",2017,88,92,-4
+"Algeria",2016,94,96,-2
+"Algeria",2015,95,99,-4
+"Algeria",2014,95,99,-4
+"Algeria",2013,95,93,2
+"Algeria",2012,95,95,0
+"Algeria",2011,95,96,-1
+"Algeria",2010,95,95,0
+"Algeria",2009,92,98,-6
+"Algeria",2008,88,96,-8
+"Algeria",2007,92,95,-3
+"Algeria",2006,91,98,-7
+"Algeria",2005,83,94,-11
+"Algeria",2004,81,94,-13
+"Algeria",2003,84,96,-12
+"Algeria",2002,81,93,-12
+"Algeria",2001,83,73,10
+"Algeria",2000,80,78,2
+"Andorra",2021,99,97,2
+"Andorra",2020,98,93,5
+"Andorra",2019,99,94,5
+"Andorra",2018,99,95,4
+"Andorra",2017,99,94,5
+"Andorra",2016,97,90,7
+"Andorra",2015,96,88,8
+"Andorra",2014,96,90,6
+"Andorra",2013,95,91,4
+"Andorra",2012,98,89,9
+"Andorra",2011,99,82,17
+"Andorra",2010,99,86,13
+"Andorra",2009,98,82,16
+"Andorra",2008,98,86,12
+"Andorra",2007,94,80,14
+"Andorra",2006,91,0,0
+"Andorra",2005,94,0,0
+"Andorra",2004,98,0,0
+"Andorra",2003,96,0,0
+"Andorra",2002,98,0,0
+"Andorra",2001,97,0,0
+"Andorra",2000,97,0,0
+"Angola",2021,36,32,4
+"Angola",2020,44,41,3
+"Angola",2019,51,45,6
+"Angola",2018,50,35,15
+"Angola",2017,42,30,12
+"Angola",2016,45,26,19
+"Angola",2015,51,26,25
+"Angola",2014,56,0,0
+"Angola",2013,59,0,0
+"Angola",2012,65,0,0
+"Angola",2011,57,0,0
+"Angola",2010,62,0,0
+"Angola",2009,46,0,0
+"Angola",2008,48,0,0
+"Angola",2007,58,0,0
+"Angola",2006,21,0,0
+"Angola",2005,21,0,0
+"Angola",2004,43,0,0
+"Angola",2003,44,0,0
+"Angola",2002,59,0,0
+"Angola",2001,60,0,0
+"Angola",2000,32,0,0
+"Antigua and Barbuda",2021,85,76,9
+"Antigua and Barbuda",2020,89,80,9
+"Antigua and Barbuda",2019,93,80,13
+"Antigua and Barbuda",2018,96,95,1
+"Antigua and Barbuda",2017,99,95,4
+"Antigua and Barbuda",2016,88,68,20
+"Antigua and Barbuda",2015,91,84,7
+"Antigua and Barbuda",2014,93,99,-6
+"Antigua and Barbuda",2013,96,87,9
+"Antigua and Barbuda",2012,98,90,8
+"Antigua and Barbuda",2011,99,89,10
+"Antigua and Barbuda",2010,98,92,6
+"Antigua and Barbuda",2009,99,94,5
+"Antigua and Barbuda",2008,99,83,16
+"Antigua and Barbuda",2007,99,78,21
+"Antigua and Barbuda",2006,99,68,31
+"Antigua and Barbuda",2005,99,46,53
+"Antigua and Barbuda",2004,97,0,0
+"Antigua and Barbuda",2003,99,0,0
+"Antigua and Barbuda",2002,99,0,0
+"Antigua and Barbuda",2001,97,0,0
+"Antigua and Barbuda",2000,95,0,0
+"Argentina",2021,81,79,2
+"Argentina",2020,77,71,6
+"Argentina",2019,86,84,2
+"Argentina",2018,94,99,-5
+"Argentina",2017,89,89,0
+"Argentina",2016,90,88,2
+"Argentina",2015,89,87,2
+"Argentina",2014,95,96,-1
+"Argentina",2013,94,83,11
+"Argentina",2012,94,89,5
+"Argentina",2011,95,91,4
+"Argentina",2010,95,94,1
+"Argentina",2009,96,96,0
+"Argentina",2008,96,88,8
+"Argentina",2007,94,84,10
+"Argentina",2006,97,91,6
+"Argentina",2005,98,88,10
+"Argentina",2004,99,93,6
+"Argentina",2003,97,80,17
+"Argentina",2002,95,83,12
+"Argentina",2001,89,56,33
+"Argentina",2000,91,56,35
+"Armenia",2021,94,94,0
+"Armenia",2020,94,94,0
+"Armenia",2019,95,96,-1
+"Armenia",2018,95,96,-1
+"Armenia",2017,96,97,-1
+"Armenia",2016,97,97,0
+"Armenia",2015,97,97,0
+"Armenia",2014,97,97,0
+"Armenia",2013,97,97,0
+"Armenia",2012,97,97,0
+"Armenia",2011,97,98,-1
+"Armenia",2010,97,97,0
+"Armenia",2009,96,96,0
+"Armenia",2008,94,94,0
+"Armenia",2007,92,93,-1
+"Armenia",2006,92,85,7
+"Armenia",2005,94,92,2
+"Armenia",2004,92,94,-2
+"Armenia",2003,94,93,1
+"Armenia",2002,91,95,-4
+"Armenia",2001,93,96,-3
+"Armenia",2000,92,94,-2
+"Australia",2021,93,94,-1
+"Australia",2020,93,94,-1
+"Australia",2019,94,94,0
+"Australia",2018,94,93,1
+"Australia",2017,94,93,1
+"Australia",2016,95,94,1
+"Australia",2015,95,93,2
+"Australia",2014,94,93,1
+"Australia",2013,94,92,2
+"Australia",2012,94,91,3
+"Australia",2011,94,90,4
+"Australia",2010,94,88,6
+"Australia",2009,94,82,12
+"Australia",2008,94,80,14
+"Australia",2007,94,89,5
+"Australia",2006,94,87,7
+"Australia",2005,94,85,9
+"Australia",2004,94,85,9
+"Australia",2003,94,0,0
+"Australia",2002,94,0,0
+"Australia",2001,92,0,0
+"Australia",2000,91,0,0
+"Austria",2021,95,88,7
+"Austria",2020,95,88,7
+"Austria",2019,95,86,9
+"Austria",2018,94,84,10
+"Austria",2017,96,84,12
+"Austria",2016,95,89,6
+"Austria",2015,96,88,8
+"Austria",2014,96,87,9
+"Austria",2013,92,82,10
+"Austria",2012,88,78,10
+"Austria",2011,84,73,11
+"Austria",2010,80,69,11
+"Austria",2009,76,64,12
+"Austria",2008,83,62,21
+"Austria",2007,79,56,23
+"Austria",2006,80,61,19
+"Austria",2005,75,54,21
+"Austria",2004,74,47,27
+"Austria",2003,79,46,33
+"Austria",2002,78,39,39
+"Austria",2001,79,34,45
+"Austria",2000,75,35,40
+"Azerbaijan",2021,93,90,3
+"Azerbaijan",2020,82,79,3
+"Azerbaijan",2019,98,97,1
+"Azerbaijan",2018,96,96,0
+"Azerbaijan",2017,98,97,1
+"Azerbaijan",2016,98,98,0
+"Azerbaijan",2015,98,98,0
+"Azerbaijan",2014,98,98,0
+"Azerbaijan",2013,98,98,0
+"Azerbaijan",2012,94,95,-1
+"Azerbaijan",2011,92,92,0
+"Azerbaijan",2010,89,89,0
+"Azerbaijan",2009,85,83,2
+"Azerbaijan",2008,79,79,0
+"Azerbaijan",2007,75,75,0
+"Azerbaijan",2006,69,68,1
+"Azerbaijan",2005,67,67,0
+"Azerbaijan",2004,67,67,0
+"Azerbaijan",2003,67,66,1
+"Azerbaijan",2002,66,67,-1
+"Azerbaijan",2001,68,65,3
+"Azerbaijan",2000,67,0,0
+"Bahamas",2021,82,82,0
+"Bahamas",2020,87,83,4
+"Bahamas",2019,83,83,0
+"Bahamas",2018,89,69,20
+"Bahamas",2017,90,76,14
+"Bahamas",2016,89,74,15
+"Bahamas",2015,94,76,18
+"Bahamas",2014,92,72,20
+"Bahamas",2013,92,69,23
+"Bahamas",2012,91,73,18
+"Bahamas",2011,90,79,11
+"Bahamas",2010,94,78,16
+"Bahamas",2009,98,76,22
+"Bahamas",2008,90,80,10
+"Bahamas",2007,96,84,12
+"Bahamas",2006,88,88,0
+"Bahamas",2005,85,88,-3
+"Bahamas",2004,89,95,-6
+"Bahamas",2003,90,0,0
+"Bahamas",2002,94,0,0
+"Bahamas",2001,94,0,0
+"Bahamas",2000,93,0,0
+"Bahrain",2021,99,99,0
+"Bahrain",2020,99,99,0
+"Bahrain",2019,99,99,0
+"Bahrain",2018,99,99,0
+"Bahrain",2017,99,99,0
+"Bahrain",2016,99,99,0
+"Bahrain",2015,99,99,0
+"Bahrain",2014,99,99,0
+"Bahrain",2013,99,99,0
+"Bahrain",2012,99,99,0
+"Bahrain",2011,99,98,1
+"Bahrain",2010,99,98,1
+"Bahrain",2009,99,99,0
+"Bahrain",2008,99,97,2
+"Bahrain",2007,99,99,0
+"Bahrain",2006,99,99,0
+"Bahrain",2005,99,99,0
+"Bahrain",2004,99,99,0
+"Bahrain",2003,99,99,0
+"Bahrain",2002,99,97,2
+"Bahrain",2001,98,99,-1
+"Bahrain",2000,98,92,6
+"Bangladesh",2021,97,93,4
+"Bangladesh",2020,97,93,4
+"Bangladesh",2019,97,93,4
+"Bangladesh",2018,97,93,4
+"Bangladesh",2017,97,93,4
+"Bangladesh",2016,97,92,5
+"Bangladesh",2015,97,90,7
+"Bangladesh",2014,94,89,5
+"Bangladesh",2013,91,82,9
+"Bangladesh",2012,88,41,47
+"Bangladesh",2011,93,0,0
+"Bangladesh",2010,88,0,0
+"Bangladesh",2009,93,0,0
+"Bangladesh",2008,92,0,0
+"Bangladesh",2007,89,0,0
+"Bangladesh",2006,83,0,0
+"Bangladesh",2005,88,0,0
+"Bangladesh",2004,81,0,0
+"Bangladesh",2003,76,0,0
+"Bangladesh",2002,75,0,0
+"Bangladesh",2001,77,0,0
+"Bangladesh",2000,74,0,0
+"Barbados",2021,77,70,7
+"Barbados",2020,89,78,11
+"Barbados",2019,92,77,15
+"Barbados",2018,85,74,11
+"Barbados",2017,92,77,15
+"Barbados",2016,92,87,5
+"Barbados",2015,96,89,7
+"Barbados",2014,95,91,4
+"Barbados",2013,87,89,-2
+"Barbados",2012,90,90,0
+"Barbados",2011,93,94,-1
+"Barbados",2010,85,96,-11
+"Barbados",2009,94,97,-3
+"Barbados",2008,94,97,-3
+"Barbados",2007,75,96,-21
+"Barbados",2006,92,94,-2
+"Barbados",2005,93,98,-5
+"Barbados",2004,98,99,-1
+"Barbados",2003,90,71,19
+"Barbados",2002,91,41,50
+"Barbados",2001,93,12,81
+"Barbados",2000,94,0,0
+"Belarus",2021,98,98,0
+"Belarus",2020,97,98,-1
+"Belarus",2019,98,98,0
+"Belarus",2018,98,98,0
+"Belarus",2017,97,98,-1
+"Belarus",2016,98,98,0
+"Belarus",2015,99,99,0
+"Belarus",2014,99,98,1
+"Belarus",2013,99,99,0
+"Belarus",2012,98,97,1
+"Belarus",2011,99,99,0
+"Belarus",2010,99,99,0
+"Belarus",2009,99,99,0
+"Belarus",2008,99,99,0
+"Belarus",2007,99,99,0
+"Belarus",2006,97,95,2
+"Belarus",2005,99,98,1
+"Belarus",2004,99,98,1
+"Belarus",2003,99,98,1
+"Belarus",2002,99,98,1
+"Belarus",2001,99,97,2
+"Belarus",2000,98,92,6
+"Belgium",2021,96,85,11
+"Belgium",2020,96,85,11
+"Belgium",2019,96,85,11
+"Belgium",2018,96,85,11
+"Belgium",2017,96,85,11
+"Belgium",2016,96,85,11
+"Belgium",2015,96,85,11
+"Belgium",2014,96,85,11
+"Belgium",2013,96,85,11
+"Belgium",2012,96,85,11
+"Belgium",2011,95,83,12
+"Belgium",2010,95,83,12
+"Belgium",2009,95,83,12
+"Belgium",2008,93,81,12
+"Belgium",2007,92,78,14
+"Belgium",2006,92,78,14
+"Belgium",2005,88,0,0
+"Belgium",2004,82,0,0
+"Belgium",2003,82,0,0
+"Belgium",2002,82,0,0
+"Belgium",2001,82,0,0
+"Belgium",2000,82,0,0
+"Belize",2021,79,77,2
+"Belize",2020,82,87,-5
+"Belize",2019,96,95,1
+"Belize",2018,97,91,6
+"Belize",2017,90,88,2
+"Belize",2016,95,96,-1
+"Belize",2015,96,95,1
+"Belize",2014,95,92,3
+"Belize",2013,99,92,7
+"Belize",2012,96,93,3
+"Belize",2011,98,98,0
+"Belize",2010,98,91,7
+"Belize",2009,97,92,5
+"Belize",2008,96,90,6
+"Belize",2007,96,89,7
+"Belize",2006,99,92,7
+"Belize",2005,95,87,8
+"Belize",2004,97,0,0
+"Belize",2003,96,0,0
+"Belize",2002,88,0,0
+"Belize",2001,94,0,0
+"Belize",2000,96,0,0
+"Benin",2021,68,0,0
+"Benin",2020,65,0,0
+"Benin",2019,68,0,0
+"Benin",2018,68,0,0
+"Benin",2017,68,0,0
+"Benin",2016,68,0,0
+"Benin",2015,67,0,0
+"Benin",2014,65,0,0
+"Benin",2013,68,0,0
+"Benin",2012,74,0,0
+"Benin",2011,70,0,0
+"Benin",2010,68,0,0
+"Benin",2009,71,0,0
+"Benin",2008,66,0,0
+"Benin",2007,70,0,0
+"Benin",2006,66,0,0
+"Benin",2005,61,0,0
+"Benin",2004,63,0,0
+"Benin",2003,65,0,0
+"Benin",2002,66,0,0
+"Benin",2001,68,0,0
+"Benin",2000,70,0,0
+"Bhutan",2021,97,91,6
+"Bhutan",2020,93,92,1
+"Bhutan",2019,97,92,5
+"Bhutan",2018,97,91,6
+"Bhutan",2017,97,99,-2
+"Bhutan",2016,97,90,7
+"Bhutan",2015,97,94,3
+"Bhutan",2014,97,92,5
+"Bhutan",2013,94,89,5
+"Bhutan",2012,95,90,5
+"Bhutan",2011,95,95,0
+"Bhutan",2010,95,85,10
+"Bhutan",2009,94,79,15
+"Bhutan",2008,99,72,27
+"Bhutan",2007,95,0,0
+"Bhutan",2006,90,0,0
+"Bhutan",2005,93,0,0
+"Bhutan",2004,87,0,0
+"Bhutan",2003,88,0,0
+"Bhutan",2002,78,0,0
+"Bhutan",2001,78,0,0
+"Bhutan",2000,78,0,0
+"Bolivia (Plurinational State of)",2021,75,56,19
+"Bolivia (Plurinational State of)",2020,74,46,28
+"Bolivia (Plurinational State of)",2019,79,44,35
+"Bolivia (Plurinational State of)",2018,89,38,51
+"Bolivia (Plurinational State of)",2017,83,0,0
+"Bolivia (Plurinational State of)",2016,94,0,0
+"Bolivia (Plurinational State of)",2015,95,0,0
+"Bolivia (Plurinational State of)",2014,89,0,0
+"Bolivia (Plurinational State of)",2013,87,0,0
+"Bolivia (Plurinational State of)",2012,92,0,0
+"Bolivia (Plurinational State of)",2011,96,0,0
+"Bolivia (Plurinational State of)",2010,88,0,0
+"Bolivia (Plurinational State of)",2009,93,0,0
+"Bolivia (Plurinational State of)",2008,92,0,0
+"Bolivia (Plurinational State of)",2007,86,0,0
+"Bolivia (Plurinational State of)",2006,88,0,0
+"Bolivia (Plurinational State of)",2005,89,0,0
+"Bolivia (Plurinational State of)",2004,90,0,0
+"Bolivia (Plurinational State of)",2003,96,0,0
+"Bolivia (Plurinational State of)",2002,91,0,0
+"Bolivia (Plurinational State of)",2001,88,0,0
+"Bolivia (Plurinational State of)",2000,84,0,0
+"Bosnia and Herzegovina",2021,68,76,-8
+"Bosnia and Herzegovina",2020,68,76,-8
+"Bosnia and Herzegovina",2019,68,76,-8
+"Bosnia and Herzegovina",2018,68,76,-8
+"Bosnia and Herzegovina",2017,69,80,-11
+"Bosnia and Herzegovina",2016,68,78,-10
+"Bosnia and Herzegovina",2015,83,88,-5
+"Bosnia and Herzegovina",2014,89,92,-3
+"Bosnia and Herzegovina",2013,92,93,-1
+"Bosnia and Herzegovina",2012,94,94,0
+"Bosnia and Herzegovina",2011,89,88,1
+"Bosnia and Herzegovina",2010,91,91,0
+"Bosnia and Herzegovina",2009,93,88,5
+"Bosnia and Herzegovina",2008,84,92,-8
+"Bosnia and Herzegovina",2007,96,95,1
+"Bosnia and Herzegovina",2006,85,93,-8
+"Bosnia and Herzegovina",2005,90,90,0
+"Bosnia and Herzegovina",2004,88,88,0
+"Bosnia and Herzegovina",2003,84,85,-1
+"Bosnia and Herzegovina",2002,89,90,-1
+"Bosnia and Herzegovina",2001,92,86,6
+"Bosnia and Herzegovina",2000,80,74,6
+"Botswana",2021,97,70,27
+"Botswana",2020,87,66,21
+"Botswana",2019,97,76,21
+"Botswana",2018,97,74,23
+"Botswana",2017,97,74,23
+"Botswana",2016,97,74,23
+"Botswana",2015,97,80,17
+"Botswana",2014,97,85,12
+"Botswana",2013,97,83,14
+"Botswana",2012,97,0,0
+"Botswana",2011,97,0,0
+"Botswana",2010,96,0,0
+"Botswana",2009,96,0,0
+"Botswana",2008,95,0,0
+"Botswana",2007,95,0,0
+"Botswana",2006,94,0,0
+"Botswana",2005,93,0,0
+"Botswana",2004,93,0,0
+"Botswana",2003,92,0,0
+"Botswana",2002,92,0,0
+"Botswana",2001,91,0,0
+"Botswana",2000,91,0,0
+"Brazil",2021,73,46,27
+"Brazil",2020,79,44,35
+"Brazil",2019,91,54,37
+"Brazil",2018,92,76,16
+"Brazil",2017,91,76,15
+"Brazil",2016,95,77,18
+"Brazil",2015,96,80,16
+"Brazil",2014,97,89,8
+"Brazil",2013,98,69,29
+"Brazil",2012,99,70,29
+"Brazil",2011,99,71,28
+"Brazil",2010,99,53,46
+"Brazil",2009,99,55,44
+"Brazil",2008,99,56,43
+"Brazil",2007,99,49,50
+"Brazil",2006,99,55,44
+"Brazil",2005,98,61,37
+"Brazil",2004,97,68,29
+"Brazil",2003,97,74,23
+"Brazil",2002,96,80,16
+"Brazil",2001,99,95,4
+"Brazil",2000,99,95,4
+"Brunei Darussalam",2021,99,99,0
+"Brunei Darussalam",2020,99,97,2
+"Brunei Darussalam",2019,97,98,-1
+"Brunei Darussalam",2018,99,98,1
+"Brunei Darussalam",2017,97,98,-1
+"Brunei Darussalam",2016,98,97,1
+"Brunei Darussalam",2015,96,97,-1
+"Brunei Darussalam",2014,97,96,1
+"Brunei Darussalam",2013,96,92,4
+"Brunei Darussalam",2012,95,96,-1
+"Brunei Darussalam",2011,91,93,-2
+"Brunei Darussalam",2010,94,93,1
+"Brunei Darussalam",2009,99,99,0
+"Brunei Darussalam",2008,99,90,9
+"Brunei Darussalam",2007,97,92,5
+"Brunei Darussalam",2006,97,94,3
+"Brunei Darussalam",2005,98,95,3
+"Brunei Darussalam",2004,99,97,2
+"Brunei Darussalam",2003,98,96,2
+"Brunei Darussalam",2002,99,96,3
+"Brunei Darussalam",2001,99,95,4
+"Brunei Darussalam",2000,99,95,4
+"Bulgaria",2021,89,86,3
+"Bulgaria",2020,88,84,4
+"Bulgaria",2019,95,95,0
+"Bulgaria",2018,93,87,6
+"Bulgaria",2017,94,92,2
+"Bulgaria",2016,92,88,4
+"Bulgaria",2015,92,87,5
+"Bulgaria",2014,93,89,4
+"Bulgaria",2013,95,94,1
+"Bulgaria",2012,94,94,0
+"Bulgaria",2011,95,94,1
+"Bulgaria",2010,97,96,1
+"Bulgaria",2009,96,93,3
+"Bulgaria",2008,96,94,2
+"Bulgaria",2007,96,94,2
+"Bulgaria",2006,96,93,3
+"Bulgaria",2005,96,92,4
+"Bulgaria",2004,95,91,4
+"Bulgaria",2003,96,89,7
+"Bulgaria",2002,92,79,13
+"Bulgaria",2001,90,85,5
+"Bulgaria",2000,89,83,6
+"Burkina Faso",2021,88,71,17
+"Burkina Faso",2020,88,71,17
+"Burkina Faso",2019,88,71,17
+"Burkina Faso",2018,88,71,17
+"Burkina Faso",2017,88,65,23
+"Burkina Faso",2016,88,59,29
+"Burkina Faso",2015,88,50,38
+"Burkina Faso",2014,88,17,71
+"Burkina Faso",2013,82,0,0
+"Burkina Faso",2012,87,0,0
+"Burkina Faso",2011,89,0,0
+"Burkina Faso",2010,92,0,0
+"Burkina Faso",2009,94,0,0
+"Burkina Faso",2008,94,0,0
+"Burkina Faso",2007,94,0,0
+"Burkina Faso",2006,88,0,0
+"Burkina Faso",2005,84,0,0
+"Burkina Faso",2004,78,0,0
+"Burkina Faso",2003,76,0,0
+"Burkina Faso",2002,64,0,0
+"Burkina Faso",2001,63,0,0
+"Burkina Faso",2000,48,0,0
+"Burundi",2021,90,85,5
+"Burundi",2020,90,83,7
+"Burundi",2019,92,80,12
+"Burundi",2018,88,77,11
+"Burundi",2017,90,75,15
+"Burundi",2016,93,72,21
+"Burundi",2015,93,65,28
+"Burundi",2014,94,60,34
+"Burundi",2013,98,51,47
+"Burundi",2012,93,0,0
+"Burundi",2011,93,0,0
+"Burundi",2010,92,0,0
+"Burundi",2009,91,0,0
+"Burundi",2008,84,0,0
+"Burundi",2007,88,0,0
+"Burundi",2006,92,0,0
+"Burundi",2005,87,0,0
+"Burundi",2004,78,0,0
+"Burundi",2003,76,0,0
+"Burundi",2002,75,0,0
+"Burundi",2001,73,0,0
+"Burundi",2000,72,0,0
+"Cabo Verde",2021,95,86,9
+"Cabo Verde",2020,95,86,9
+"Cabo Verde",2019,98,91,7
+"Cabo Verde",2018,99,88,11
+"Cabo Verde",2017,96,85,11
+"Cabo Verde",2016,93,92,1
+"Cabo Verde",2015,92,95,-3
+"Cabo Verde",2014,93,79,14
+"Cabo Verde",2013,91,89,2
+"Cabo Verde",2012,91,94,-3
+"Cabo Verde",2011,96,99,-3
+"Cabo Verde",2010,97,0,0
+"Cabo Verde",2009,97,0,0
+"Cabo Verde",2008,96,0,0
+"Cabo Verde",2007,95,0,0
+"Cabo Verde",2006,94,0,0
+"Cabo Verde",2005,92,0,0
+"Cabo Verde",2004,91,0,0
+"Cabo Verde",2003,90,0,0
+"Cabo Verde",2002,89,0,0
+"Cabo Verde",2001,88,0,0
+"Cabo Verde",2000,86,0,0
+"Cambodia",2021,84,71,13
+"Cambodia",2020,84,80,4
+"Cambodia",2019,84,82,2
+"Cambodia",2018,84,70,14
+"Cambodia",2017,84,72,12
+"Cambodia",2016,84,67,17
+"Cambodia",2015,84,61,23
+"Cambodia",2014,83,62,21
+"Cambodia",2013,79,52,27
+"Cambodia",2012,84,41,43
+"Cambodia",2011,88,0,0
+"Cambodia",2010,90,0,0
+"Cambodia",2009,92,0,0
+"Cambodia",2008,89,0,0
+"Cambodia",2007,79,0,0
+"Cambodia",2006,78,0,0
+"Cambodia",2005,79,0,0
+"Cambodia",2004,80,0,0
+"Cambodia",2003,65,0,0
+"Cambodia",2002,52,0,0
+"Cambodia",2001,59,0,0
+"Cambodia",2000,65,0,0
+"Cameroon",2021,62,35,27
+"Cameroon",2020,62,28,34
+"Cameroon",2019,60,0,0
+"Cameroon",2018,59,0,0
+"Cameroon",2017,65,0,0
+"Cameroon",2016,71,0,0
+"Cameroon",2015,74,0,0
+"Cameroon",2014,78,0,0
+"Cameroon",2013,83,0,0
+"Cameroon",2012,82,0,0
+"Cameroon",2011,76,0,0
+"Cameroon",2010,79,0,0
+"Cameroon",2009,74,0,0
+"Cameroon",2008,80,0,0
+"Cameroon",2007,74,0,0
+"Cameroon",2006,73,0,0
+"Cameroon",2005,68,0,0
+"Cameroon",2004,64,0,0
+"Cameroon",2003,61,0,0
+"Cameroon",2002,53,0,0
+"Cameroon",2001,51,0,0
+"Cameroon",2000,49,0,0
+"Canada",2021,90,83,7
+"Canada",2020,90,83,7
+"Canada",2019,90,87,3
+"Canada",2018,90,87,3
+"Canada",2017,90,87,3
+"Canada",2016,89,86,3
+"Canada",2015,89,86,3
+"Canada",2014,90,86,4
+"Canada",2013,90,86,4
+"Canada",2012,89,83,6
+"Canada",2011,88,0,0
+"Canada",2010,90,0,0
+"Canada",2009,91,0,0
+"Canada",2008,93,0,0
+"Canada",2007,94,0,0
+"Canada",2006,93,0,0
+"Canada",2005,94,0,0
+"Canada",2004,94,0,0
+"Canada",2003,95,0,0
+"Canada",2002,95,0,0
+"Canada",2001,95,0,0
+"Canada",2000,96,0,0
+"Central African Republic",2021,41,0,0
+"Central African Republic",2020,41,0,0
+"Central African Republic",2019,41,0,0
+"Central African Republic",2018,41,0,0
+"Central African Republic",2017,41,0,0
+"Central African Republic",2016,45,0,0
+"Central African Republic",2015,46,0,0
+"Central African Republic",2014,47,0,0
+"Central African Republic",2013,25,0,0
+"Central African Republic",2012,48,0,0
+"Central African Republic",2011,49,0,0
+"Central African Republic",2010,53,0,0
+"Central African Republic",2009,56,0,0
+"Central African Republic",2008,58,0,0
+"Central African Republic",2007,59,0,0
+"Central African Republic",2006,61,0,0
+"Central African Republic",2005,62,0,0
+"Central African Republic",2004,55,0,0
+"Central African Republic",2003,49,0,0
+"Central African Republic",2002,42,0,0
+"Central African Republic",2001,35,0,0
+"Central African Republic",2000,36,0,0
+"Chad",2021,55,0,0
+"Chad",2020,47,0,0
+"Chad",2019,41,0,0
+"Chad",2018,42,0,0
+"Chad",2017,37,0,0
+"Chad",2016,37,0,0
+"Chad",2015,46,0,0
+"Chad",2014,45,0,0
+"Chad",2013,57,0,0
+"Chad",2012,63,0,0
+"Chad",2011,54,0,0
+"Chad",2010,46,0,0
+"Chad",2009,36,0,0
+"Chad",2008,27,0,0
+"Chad",2007,31,0,0
+"Chad",2006,39,0,0
+"Chad",2005,27,0,0
+"Chad",2004,16,0,0
+"Chad",2003,23,0,0
+"Chad",2002,25,0,0
+"Chad",2001,26,0,0
+"Chad",2000,28,0,0
+"Chile",2021,92,58,34
+"Chile",2020,91,83,8
+"Chile",2019,95,91,4
+"Chile",2018,93,93,0
+"Chile",2017,93,90,3
+"Chile",2016,93,87,6
+"Chile",2015,96,89,7
+"Chile",2014,97,88,9
+"Chile",2013,90,78,12
+"Chile",2012,90,74,16
+"Chile",2011,91,77,14
+"Chile",2010,93,84,9
+"Chile",2009,93,89,4
+"Chile",2008,96,89,7
+"Chile",2007,92,95,-3
+"Chile",2006,91,95,-4
+"Chile",2005,90,96,-6
+"Chile",2004,94,96,-2
+"Chile",2003,96,0,0
+"Chile",2002,95,0,0
+"Chile",2001,96,0,0
+"Chile",2000,97,0,0
+"China",2021,99,99,0
+"China",2020,99,99,0
+"China",2019,99,98,1
+"China",2018,99,99,0
+"China",2017,99,99,0
+"China",2016,99,99,0
+"China",2015,99,99,0
+"China",2014,99,99,0
+"China",2013,99,99,0
+"China",2012,99,99,0
+"China",2011,99,99,0
+"China",2010,99,99,0
+"China",2009,99,98,1
+"China",2008,97,95,2
+"China",2007,94,92,2
+"China",2006,93,94,-1
+"China",2005,86,84,2
+"China",2004,86,0,0
+"China",2003,85,0,0
+"China",2002,85,0,0
+"China",2001,85,0,0
+"China",2000,84,0,0
+"Colombia",2021,86,86,0
+"Colombia",2020,90,88,2
+"Colombia",2019,95,89,6
+"Colombia",2018,95,88,7
+"Colombia",2017,93,89,4
+"Colombia",2016,93,87,6
+"Colombia",2015,94,86,8
+"Colombia",2014,91,88,3
+"Colombia",2013,92,72,20
+"Colombia",2012,94,80,14
+"Colombia",2011,88,76,12
+"Colombia",2010,88,74,14
+"Colombia",2009,95,71,24
+"Colombia",2008,92,70,22
+"Colombia",2007,95,93,2
+"Colombia",2006,95,85,10
+"Colombia",2005,94,73,21
+"Colombia",2004,92,70,22
+"Colombia",2003,93,70,23
+"Colombia",2002,93,93,0
+"Colombia",2001,93,83,10
+"Colombia",2000,88,84,4
+"Comoros",2021,82,19,63
+"Comoros",2020,89,0,0
+"Comoros",2019,90,0,0
+"Comoros",2018,90,0,0
+"Comoros",2017,90,0,0
+"Comoros",2016,90,0,0
+"Comoros",2015,90,0,0
+"Comoros",2014,86,0,0
+"Comoros",2013,85,0,0
+"Comoros",2012,85,0,0
+"Comoros",2011,79,0,0
+"Comoros",2010,72,0,0
+"Comoros",2009,79,0,0
+"Comoros",2008,76,0,0
+"Comoros",2007,65,0,0
+"Comoros",2006,66,0,0
+"Comoros",2005,67,0,0
+"Comoros",2004,76,0,0
+"Comoros",2003,67,0,0
+"Comoros",2002,71,0,0
+"Comoros",2001,70,0,0
+"Comoros",2000,70,0,0
+"Congo",2021,68,31,37
+"Congo",2020,68,29,39
+"Congo",2019,73,9,64
+"Congo",2018,75,0,0
+"Congo",2017,70,0,0
+"Congo",2016,67,0,0
+"Congo",2015,80,0,0
+"Congo",2014,80,0,0
+"Congo",2013,80,0,0
+"Congo",2012,80,0,0
+"Congo",2011,83,0,0
+"Congo",2010,75,0,0
+"Congo",2009,63,0,0
+"Congo",2008,69,0,0
+"Congo",2007,59,0,0
+"Congo",2006,61,0,0
+"Congo",2005,54,0,0
+"Congo",2004,65,0,0
+"Congo",2003,50,0,0
+"Congo",2002,37,0,0
+"Congo",2001,35,0,0
+"Congo",2000,34,0,0
+"Cook Islands",2021,99,98,1
+"Cook Islands",2020,99,98,1
+"Cook Islands",2019,99,98,1
+"Cook Islands",2018,99,99,0
+"Cook Islands",2017,98,95,3
+"Cook Islands",2016,90,90,0
+"Cook Islands",2015,99,95,4
+"Cook Islands",2014,98,98,0
+"Cook Islands",2013,97,95,2
+"Cook Islands",2012,97,98,-1
+"Cook Islands",2011,89,96,-7
+"Cook Islands",2010,99,98,1
+"Cook Islands",2009,78,61,17
+"Cook Islands",2008,95,95,0
+"Cook Islands",2007,98,98,0
+"Cook Islands",2006,99,99,0
+"Cook Islands",2005,99,97,2
+"Cook Islands",2004,99,86,13
+"Cook Islands",2003,99,88,11
+"Cook Islands",2002,95,61,34
+"Cook Islands",2001,83,50,33
+"Cook Islands",2000,76,70,6
+"Costa Rica",2021,89,69,20
+"Costa Rica",2020,95,81,14
+"Costa Rica",2019,95,93,2
+"Costa Rica",2018,94,93,1
+"Costa Rica",2017,96,93,3
+"Costa Rica",2016,93,87,6
+"Costa Rica",2015,93,90,3
+"Costa Rica",2014,95,90,5
+"Costa Rica",2013,91,92,-1
+"Costa Rica",2012,90,95,-5
+"Costa Rica",2011,83,80,3
+"Costa Rica",2010,83,79,4
+"Costa Rica",2009,81,84,-3
+"Costa Rica",2008,89,89,0
+"Costa Rica",2007,90,0,0
+"Costa Rica",2006,90,0,0
+"Costa Rica",2005,89,0,0
+"Costa Rica",2004,88,0,0
+"Costa Rica",2003,89,0,0
+"Costa Rica",2002,94,0,0
+"Costa Rica",2001,82,0,0
+"Costa Rica",2000,82,0,0
+"Côte d'Ivoire",2021,68,1,67
+"Côte d'Ivoire",2020,66,0,0
+"Côte d'Ivoire",2019,73,0,0
+"Côte d'Ivoire",2018,75,0,0
+"Côte d'Ivoire",2017,70,0,0
+"Côte d'Ivoire",2016,73,0,0
+"Côte d'Ivoire",2015,67,0,0
+"Côte d'Ivoire",2014,59,0,0
+"Côte d'Ivoire",2013,69,0,0
+"Côte d'Ivoire",2012,74,0,0
+"Côte d'Ivoire",2011,49,0,0
+"Côte d'Ivoire",2010,64,0,0
+"Côte d'Ivoire",2009,67,0,0
+"Côte d'Ivoire",2008,63,0,0
+"Côte d'Ivoire",2007,67,0,0
+"Côte d'Ivoire",2006,73,0,0
+"Côte d'Ivoire",2005,84,0,0
+"Côte d'Ivoire",2004,78,0,0
+"Côte d'Ivoire",2003,70,0,0
+"Côte d'Ivoire",2002,71,0,0
+"Côte d'Ivoire",2001,71,0,0
+"Côte d'Ivoire",2000,68,0,0
+"Croatia",2021,89,90,-1
+"Croatia",2020,91,91,0
+"Croatia",2019,93,95,-2
+"Croatia",2018,93,95,-2
+"Croatia",2017,89,95,-6
+"Croatia",2016,90,96,-6
+"Croatia",2015,93,96,-3
+"Croatia",2014,94,97,-3
+"Croatia",2013,94,97,-3
+"Croatia",2012,95,97,-2
+"Croatia",2011,96,98,-2
+"Croatia",2010,96,98,-2
+"Croatia",2009,95,98,-3
+"Croatia",2008,96,98,-2
+"Croatia",2007,96,98,-2
+"Croatia",2006,95,98,-3
+"Croatia",2005,96,98,-2
+"Croatia",2004,96,98,-2
+"Croatia",2003,94,98,-4
+"Croatia",2002,95,98,-3
+"Croatia",2001,94,98,-4
+"Croatia",2000,93,0,0
+"Cuba",2021,99,99,0
+"Cuba",2020,98,99,-1
+"Cuba",2019,99,99,0
+"Cuba",2018,99,99,0
+"Cuba",2017,99,99,0
+"Cuba",2016,99,99,0
+"Cuba",2015,99,99,0
+"Cuba",2014,99,98,1
+"Cuba",2013,99,97,2
+"Cuba",2012,99,96,3
+"Cuba",2011,99,95,4
+"Cuba",2010,99,98,1
+"Cuba",2009,99,95,4
+"Cuba",2008,98,98,0
+"Cuba",2007,97,99,-2
+"Cuba",2006,96,97,-1
+"Cuba",2005,98,53,45
+"Cuba",2004,99,0,0
+"Cuba",2003,99,0,0
+"Cuba",2002,98,0,0
+"Cuba",2001,96,0,0
+"Cuba",2000,94,0,0
+"Cyprus",2021,86,88,-2
+"Cyprus",2020,86,88,-2
+"Cyprus",2019,86,88,-2
+"Cyprus",2018,90,88,2
+"Cyprus",2017,90,88,2
+"Cyprus",2016,90,88,2
+"Cyprus",2015,90,88,2
+"Cyprus",2014,86,88,-2
+"Cyprus",2013,86,88,-2
+"Cyprus",2012,86,88,-2
+"Cyprus",2011,87,88,-1
+"Cyprus",2010,87,88,-1
+"Cyprus",2009,87,88,-1
+"Cyprus",2008,87,89,-2
+"Cyprus",2007,87,93,-6
+"Cyprus",2006,87,0,0
+"Cyprus",2005,86,0,0
+"Cyprus",2004,86,0,0
+"Cyprus",2003,86,0,0
+"Cyprus",2002,86,0,0
+"Cyprus",2001,86,0,0
+"Cyprus",2000,86,0,0
+"Czechia",2021,97,90,7
+"Czechia",2020,94,90,4
+"Czechia",2019,92,87,5
+"Czechia",2018,96,84,12
+"Czechia",2017,97,90,7
+"Czechia",2016,98,93,5
+"Czechia",2015,99,99,0
+"Czechia",2014,99,96,3
+"Czechia",2013,99,99,0
+"Czechia",2012,98,99,-1
+"Czechia",2011,98,98,0
+"Czechia",2010,98,98,0
+"Czechia",2009,98,98,0
+"Czechia",2008,97,98,-1
+"Czechia",2007,98,98,0
+"Czechia",2006,97,98,-1
+"Czechia",2005,97,98,-1
+"Czechia",2004,97,98,-1
+"Czechia",2003,97,98,-1
+"Czechia",2002,98,98,0
+"Czechia",2001,97,98,-1
+"Czechia",2000,97,98,-1
+"Democratic People's Republic of Korea",2021,42,41,1
+"Democratic People's Republic of Korea",2020,99,99,0
+"Democratic People's Republic of Korea",2019,98,98,0
+"Democratic People's Republic of Korea",2018,98,99,-1
+"Democratic People's Republic of Korea",2017,99,98,1
+"Democratic People's Republic of Korea",2016,99,98,1
+"Democratic People's Republic of Korea",2015,98,85,13
+"Democratic People's Republic of Korea",2014,99,76,23
+"Democratic People's Republic of Korea",2013,99,76,23
+"Democratic People's Republic of Korea",2012,99,76,23
+"Democratic People's Republic of Korea",2011,99,76,23
+"Democratic People's Republic of Korea",2010,99,76,23
+"Democratic People's Republic of Korea",2009,98,75,23
+"Democratic People's Republic of Korea",2008,98,75,23
+"Democratic People's Republic of Korea",2007,99,0,0
+"Democratic People's Republic of Korea",2006,96,0,0
+"Democratic People's Republic of Korea",2005,96,0,0
+"Democratic People's Republic of Korea",2004,95,0,0
+"Democratic People's Republic of Korea",2003,95,0,0
+"Democratic People's Republic of Korea",2002,98,0,0
+"Democratic People's Republic of Korea",2001,92,0,0
+"Democratic People's Republic of Korea",2000,78,0,0
+"Democratic Republic of the Congo",2021,55,0,0
+"Democratic Republic of the Congo",2020,62,0,0
+"Democratic Republic of the Congo",2019,65,0,0
+"Democratic Republic of the Congo",2018,64,0,0
+"Democratic Republic of the Congo",2017,65,0,0
+"Democratic Republic of the Congo",2016,63,0,0
+"Democratic Republic of the Congo",2015,65,0,0
+"Democratic Republic of the Congo",2014,69,0,0
+"Democratic Republic of the Congo",2013,68,0,0
+"Democratic Republic of the Congo",2012,69,0,0
+"Democratic Republic of the Congo",2011,66,0,0
+"Democratic Republic of the Congo",2010,66,0,0
+"Democratic Republic of the Congo",2009,65,0,0
+"Democratic Republic of the Congo",2008,64,0,0
+"Democratic Republic of the Congo",2007,64,0,0
+"Democratic Republic of the Congo",2006,63,0,0
+"Democratic Republic of the Congo",2005,61,0,0
+"Democratic Republic of the Congo",2004,57,0,0
+"Democratic Republic of the Congo",2003,49,0,0
+"Democratic Republic of the Congo",2002,42,0,0
+"Democratic Republic of the Congo",2001,35,0,0
+"Democratic Republic of the Congo",2000,46,0,0
+"Denmark",2021,95,94,1
+"Denmark",2020,94,90,4
+"Denmark",2019,96,90,6
+"Denmark",2018,95,90,5
+"Denmark",2017,97,88,9
+"Denmark",2016,94,85,9
+"Denmark",2015,91,80,11
+"Denmark",2014,90,84,6
+"Denmark",2013,89,86,3
+"Denmark",2012,90,87,3
+"Denmark",2011,87,86,1
+"Denmark",2010,85,85,0
+"Denmark",2009,84,85,-1
+"Denmark",2008,87,87,0
+"Denmark",2007,89,88,1
+"Denmark",2006,90,91,-1
+"Denmark",2005,95,91,4
+"Denmark",2004,96,88,8
+"Denmark",2003,96,88,8
+"Denmark",2002,95,92,3
+"Denmark",2001,94,87,7
+"Denmark",2000,99,0,0
+"Djibouti",2021,50,48,2
+"Djibouti",2020,62,60,2
+"Djibouti",2019,83,81,2
+"Djibouti",2018,86,81,5
+"Djibouti",2017,81,81,0
+"Djibouti",2016,75,81,-6
+"Djibouti",2015,74,82,-8
+"Djibouti",2014,71,82,-11
+"Djibouti",2013,80,82,-2
+"Djibouti",2012,83,82,1
+"Djibouti",2011,84,0,0
+"Djibouti",2010,85,0,0
+"Djibouti",2009,84,0,0
+"Djibouti",2008,73,0,0
+"Djibouti",2007,74,0,0
+"Djibouti",2006,67,0,0
+"Djibouti",2005,65,0,0
+"Djibouti",2004,60,0,0
+"Djibouti",2003,66,0,0
+"Djibouti",2002,62,0,0
+"Djibouti",2001,49,0,0
+"Djibouti",2000,50,0,0
+"Dominica",2021,92,88,4
+"Dominica",2020,92,90,2
+"Dominica",2019,92,92,0
+"Dominica",2018,84,81,3
+"Dominica",2017,77,81,-4
+"Dominica",2016,96,92,4
+"Dominica",2015,96,94,2
+"Dominica",2014,94,89,5
+"Dominica",2013,93,91,2
+"Dominica",2012,99,94,5
+"Dominica",2011,99,94,5
+"Dominica",2010,99,95,4
+"Dominica",2009,99,95,4
+"Dominica",2008,99,95,4
+"Dominica",2007,96,95,1
+"Dominica",2006,97,99,-2
+"Dominica",2005,98,99,-1
+"Dominica",2004,99,99,0
+"Dominica",2003,99,99,0
+"Dominica",2002,99,99,0
+"Dominica",2001,99,62,37
+"Dominica",2000,99,0,0
+"Dominican Republic",2021,88,60,28
+"Dominican Republic",2020,82,55,27
+"Dominican Republic",2019,96,60,36
+"Dominican Republic",2018,91,31,60
+"Dominican Republic",2017,86,0,0
+"Dominican Republic",2016,85,0,0
+"Dominican Republic",2015,90,0,0
+"Dominican Republic",2014,88,0,0
+"Dominican Republic",2013,83,0,0
+"Dominican Republic",2012,88,0,0
+"Dominican Republic",2011,87,0,0
+"Dominican Republic",2010,85,0,0
+"Dominican Republic",2009,84,0,0
+"Dominican Republic",2008,83,0,0
+"Dominican Republic",2007,82,0,0
+"Dominican Republic",2006,81,0,0
+"Dominican Republic",2005,79,0,0
+"Dominican Republic",2004,81,0,0
+"Dominican Republic",2003,83,0,0
+"Dominican Republic",2002,86,0,0
+"Dominican Republic",2001,88,0,0
+"Dominican Republic",2000,85,0,0
+"Ecuador",2021,65,58,7
+"Ecuador",2020,81,70,11
+"Ecuador",2019,83,76,7
+"Ecuador",2018,83,74,9
+"Ecuador",2017,81,73,8
+"Ecuador",2016,86,64,22
+"Ecuador",2015,84,76,8
+"Ecuador",2014,85,59,26
+"Ecuador",2013,97,70,27
+"Ecuador",2012,96,81,15
+"Ecuador",2011,94,92,2
+"Ecuador",2010,95,91,4
+"Ecuador",2009,97,99,-2
+"Ecuador",2008,98,0,0
+"Ecuador",2007,98,0,0
+"Ecuador",2006,97,0,0
+"Ecuador",2005,93,0,0
+"Ecuador",2004,99,0,0
+"Ecuador",2003,99,0,0
+"Ecuador",2002,99,0,0
+"Ecuador",2001,99,0,0
+"Ecuador",2000,99,0,0
+"Egypt",2021,96,96,0
+"Egypt",2020,94,94,0
+"Egypt",2019,95,94,1
+"Egypt",2018,94,94,0
+"Egypt",2017,94,94,0
+"Egypt",2016,95,96,-1
+"Egypt",2015,92,92,0
+"Egypt",2014,93,93,0
+"Egypt",2013,96,96,0
+"Egypt",2012,93,92,1
+"Egypt",2011,96,97,-1
+"Egypt",2010,96,97,-1
+"Egypt",2009,95,96,-1
+"Egypt",2008,92,96,-4
+"Egypt",2007,97,97,0
+"Egypt",2006,98,97,1
+"Egypt",2005,98,97,1
+"Egypt",2004,97,96,1
+"Egypt",2003,98,97,1
+"Egypt",2002,97,96,1
+"Egypt",2001,97,99,-2
+"Egypt",2000,98,97,1
+"El Salvador",2021,86,71,15
+"El Salvador",2020,71,56,15
+"El Salvador",2019,82,87,-5
+"El Salvador",2018,81,85,-4
+"El Salvador",2017,85,86,-1
+"El Salvador",2016,90,87,3
+"El Salvador",2015,95,88,7
+"El Salvador",2014,95,85,10
+"El Salvador",2013,94,85,9
+"El Salvador",2012,93,95,-2
+"El Salvador",2011,89,81,8
+"El Salvador",2010,92,78,14
+"El Salvador",2009,91,82,9
+"El Salvador",2008,95,79,16
+"El Salvador",2007,99,86,13
+"El Salvador",2006,98,89,9
+"El Salvador",2005,99,85,14
+"El Salvador",2004,93,80,13
+"El Salvador",2003,90,77,13
+"El Salvador",2002,93,0,0
+"El Salvador",2001,95,0,0
+"El Salvador",2000,97,0,0
+"Equatorial Guinea",2021,53,17,36
+"Equatorial Guinea",2020,53,0,0
+"Equatorial Guinea",2019,53,0,0
+"Equatorial Guinea",2018,53,0,0
+"Equatorial Guinea",2017,53,0,0
+"Equatorial Guinea",2016,53,0,0
+"Equatorial Guinea",2015,50,0,0
+"Equatorial Guinea",2014,53,0,0
+"Equatorial Guinea",2013,51,0,0
+"Equatorial Guinea",2012,49,0,0
+"Equatorial Guinea",2011,46,0,0
+"Equatorial Guinea",2010,44,0,0
+"Equatorial Guinea",2009,45,0,0
+"Equatorial Guinea",2008,45,0,0
+"Equatorial Guinea",2007,46,0,0
+"Equatorial Guinea",2006,47,0,0
+"Equatorial Guinea",2005,47,0,0
+"Equatorial Guinea",2004,48,0,0
+"Equatorial Guinea",2003,48,0,0
+"Equatorial Guinea",2002,49,0,0
+"Equatorial Guinea",2001,50,0,0
+"Equatorial Guinea",2000,50,0,0
+"Eritrea",2021,93,85,8
+"Eritrea",2020,93,85,8
+"Eritrea",2019,93,85,8
+"Eritrea",2018,93,85,8
+"Eritrea",2017,93,88,5
+"Eritrea",2016,95,88,7
+"Eritrea",2015,97,88,9
+"Eritrea",2014,90,0,0
+"Eritrea",2013,94,0,0
+"Eritrea",2012,98,0,0
+"Eritrea",2011,96,0,0
+"Eritrea",2010,95,0,0
+"Eritrea",2009,93,0,0
+"Eritrea",2008,91,0,0
+"Eritrea",2007,92,0,0
+"Eritrea",2006,94,0,0
+"Eritrea",2005,95,0,0
+"Eritrea",2004,96,0,0
+"Eritrea",2003,92,0,0
+"Eritrea",2002,83,0,0
+"Eritrea",2001,84,0,0
+"Eritrea",2000,76,0,0
+"Estonia",2021,89,84,5
+"Estonia",2020,91,87,4
+"Estonia",2019,88,90,-2
+"Estonia",2018,87,88,-1
+"Estonia",2017,93,91,2
+"Estonia",2016,93,92,1
+"Estonia",2015,93,92,1
+"Estonia",2014,93,93,0
+"Estonia",2013,94,92,2
+"Estonia",2012,94,94,0
+"Estonia",2011,94,95,-1
+"Estonia",2010,95,95,0
+"Estonia",2009,95,96,-1
+"Estonia",2008,95,97,-2
+"Estonia",2007,96,96,0
+"Estonia",2006,96,98,-2
+"Estonia",2005,96,98,-2
+"Estonia",2004,96,97,-1
+"Estonia",2003,95,96,-1
+"Estonia",2002,95,94,1
+"Estonia",2001,95,84,11
+"Estonia",2000,93,89,4
+"Eswatini",2021,80,69,11
+"Eswatini",2020,76,70,6
+"Eswatini",2019,81,75,6
+"Eswatini",2018,85,75,10
+"Eswatini",2017,89,70,19
+"Eswatini",2016,89,76,13
+"Eswatini",2015,89,83,6
+"Eswatini",2014,97,89,8
+"Eswatini",2013,96,89,7
+"Eswatini",2012,88,52,36
+"Eswatini",2011,87,92,-5
+"Eswatini",2010,94,99,-5
+"Eswatini",2009,94,99,-5
+"Eswatini",2008,94,99,-5
+"Eswatini",2007,94,99,-5
+"Eswatini",2006,93,99,-6
+"Eswatini",2005,93,99,-6
+"Eswatini",2004,93,99,-6
+"Eswatini",2003,93,99,-6
+"Eswatini",2002,93,99,-6
+"Eswatini",2001,93,0,0
+"Eswatini",2000,92,0,0
+"Ethiopia",2021,54,46,8
+"Ethiopia",2020,60,46,14
+"Ethiopia",2019,58,41,17
+"Ethiopia",2018,55,0,0
+"Ethiopia",2017,59,0,0
+"Ethiopia",2016,57,0,0
+"Ethiopia",2015,56,0,0
+"Ethiopia",2014,54,0,0
+"Ethiopia",2013,55,0,0
+"Ethiopia",2012,62,0,0
+"Ethiopia",2011,68,0,0
+"Ethiopia",2010,64,0,0
+"Ethiopia",2009,59,0,0
+"Ethiopia",2008,54,0,0
+"Ethiopia",2007,49,0,0
+"Ethiopia",2006,44,0,0
+"Ethiopia",2005,40,0,0
+"Ethiopia",2004,35,0,0
+"Ethiopia",2003,35,0,0
+"Ethiopia",2002,36,0,0
+"Ethiopia",2001,35,0,0
+"Ethiopia",2000,36,0,0
+"Fiji",2021,96,94,2
+"Fiji",2020,96,94,2
+"Fiji",2019,96,94,2
+"Fiji",2018,96,94,2
+"Fiji",2017,96,94,2
+"Fiji",2016,96,94,2
+"Fiji",2015,96,94,2
+"Fiji",2014,96,94,2
+"Fiji",2013,96,94,2
+"Fiji",2012,96,94,2
+"Fiji",2011,96,94,2
+"Fiji",2010,96,94,2
+"Fiji",2009,95,94,1
+"Fiji",2008,95,94,1
+"Fiji",2007,94,94,0
+"Fiji",2006,92,94,-2
+"Fiji",2005,90,74,16
+"Fiji",2004,88,0,0
+"Fiji",2003,86,0,0
+"Fiji",2002,85,0,0
+"Fiji",2001,83,0,0
+"Fiji",2000,81,0,0
+"Finland",2021,93,93,0
+"Finland",2020,95,93,2
+"Finland",2019,96,93,3
+"Finland",2018,96,93,3
+"Finland",2017,94,92,2
+"Finland",2016,94,85,9
+"Finland",2015,95,0,0
+"Finland",2014,96,0,0
+"Finland",2013,97,0,0
+"Finland",2012,97,0,0
+"Finland",2011,97,0,0
+"Finland",2010,98,0,0
+"Finland",2009,98,0,0
+"Finland",2008,97,0,0
+"Finland",2007,98,0,0
+"Finland",2006,97,0,0
+"Finland",2005,97,0,0
+"Finland",2004,97,0,0
+"Finland",2003,97,0,0
+"Finland",2002,96,0,0
+"Finland",2001,96,0,0
+"Finland",2000,96,0,0
+"France",2021,92,86,6
+"France",2020,92,86,6
+"France",2019,92,86,6
+"France",2018,90,83,7
+"France",2017,90,80,10
+"France",2016,90,80,10
+"France",2015,91,79,12
+"France",2014,91,77,14
+"France",2013,90,75,15
+"France",2012,91,72,19
+"France",2011,89,67,22
+"France",2010,89,61,28
+"France",2009,89,0,0
+"France",2008,89,0,0
+"France",2007,90,0,0
+"France",2006,89,0,0
+"France",2005,87,0,0
+"France",2004,88,0,0
+"France",2003,87,0,0
+"France",2002,86,0,0
+"France",2001,85,0,0
+"France",2000,84,0,0
+"Gabon",2021,64,0,0
+"Gabon",2020,53,0,0
+"Gabon",2019,62,0,0
+"Gabon",2018,59,0,0
+"Gabon",2017,63,0,0
+"Gabon",2016,64,0,0
+"Gabon",2015,68,0,0
+"Gabon",2014,61,0,0
+"Gabon",2013,70,0,0
+"Gabon",2012,71,0,0
+"Gabon",2011,72,0,0
+"Gabon",2010,62,0,0
+"Gabon",2009,63,0,0
+"Gabon",2008,67,0,0
+"Gabon",2007,62,0,0
+"Gabon",2006,55,0,0
+"Gabon",2005,55,0,0
+"Gabon",2004,55,0,0
+"Gabon",2003,55,0,0
+"Gabon",2002,55,0,0
+"Gabon",2001,55,0,0
+"Gabon",2000,55,0,0
+"Gambia",2021,79,67,12
+"Gambia",2020,82,64,18
+"Gambia",2019,85,61,24
+"Gambia",2018,91,71,20
+"Gambia",2017,90,68,22
+"Gambia",2016,97,79,18
+"Gambia",2015,97,81,16
+"Gambia",2014,96,73,23
+"Gambia",2013,96,53,43
+"Gambia",2012,95,56,39
+"Gambia",2011,91,0,0
+"Gambia",2010,92,0,0
+"Gambia",2009,96,0,0
+"Gambia",2008,92,0,0
+"Gambia",2007,88,0,0
+"Gambia",2006,89,0,0
+"Gambia",2005,91,0,0
+"Gambia",2004,92,0,0
+"Gambia",2003,90,0,0
+"Gambia",2002,90,0,0
+"Gambia",2001,89,0,0
+"Gambia",2000,89,0,0
+"Georgia",2021,90,81,9
+"Georgia",2020,91,77,14
+"Georgia",2019,99,97,2
+"Georgia",2018,98,96,2
+"Georgia",2017,95,90,5
+"Georgia",2016,93,85,8
+"Georgia",2015,96,91,5
+"Georgia",2014,92,87,5
+"Georgia",2013,97,89,8
+"Georgia",2012,93,79,14
+"Georgia",2011,91,77,14
+"Georgia",2010,94,84,10
+"Georgia",2009,83,71,12
+"Georgia",2008,97,87,10
+"Georgia",2007,97,92,5
+"Georgia",2006,96,88,8
+"Georgia",2005,90,87,3
+"Georgia",2004,86,75,11
+"Georgia",2003,76,57,19
+"Georgia",2002,75,40,35
+"Georgia",2001,74,8,66
+"Georgia",2000,73,0,0
+"Germany",2021,97,93,4
+"Germany",2020,97,93,4
+"Germany",2019,97,93,4
+"Germany",2018,97,93,4
+"Germany",2017,97,93,4
+"Germany",2016,97,93,4
+"Germany",2015,97,93,4
+"Germany",2014,97,93,4
+"Germany",2013,97,93,4
+"Germany",2012,97,93,4
+"Germany",2011,97,93,4
+"Germany",2010,97,93,4
+"Germany",2009,97,93,4
+"Germany",2008,97,92,5
+"Germany",2007,97,92,5
+"Germany",2006,96,90,6
+"Germany",2005,96,91,5
+"Germany",2004,96,89,7
+"Germany",2003,95,83,12
+"Germany",2002,94,77,17
+"Germany",2001,94,0,0
+"Germany",2000,92,0,0
+"Ghana",2021,94,83,11
+"Ghana",2020,88,79,9
+"Ghana",2019,92,83,9
+"Ghana",2018,92,83,9
+"Ghana",2017,95,83,12
+"Ghana",2016,89,75,14
+"Ghana",2015,89,63,26
+"Ghana",2014,92,67,25
+"Ghana",2013,89,54,35
+"Ghana",2012,88,52,36
+"Ghana",2011,91,0,0
+"Ghana",2010,93,0,0
+"Ghana",2009,93,0,0
+"Ghana",2008,86,0,0
+"Ghana",2007,95,0,0
+"Ghana",2006,85,0,0
+"Ghana",2005,83,0,0
+"Ghana",2004,83,0,0
+"Ghana",2003,80,0,0
+"Ghana",2002,78,0,0
+"Ghana",2001,78,0,0
+"Ghana",2000,90,0,0
+"Greece",2021,97,83,14
+"Greece",2020,97,83,14
+"Greece",2019,97,83,14
+"Greece",2018,97,83,14
+"Greece",2017,97,83,14
+"Greece",2016,97,83,14
+"Greece",2015,97,83,14
+"Greece",2014,97,83,14
+"Greece",2013,99,83,16
+"Greece",2012,99,83,16
+"Greece",2011,99,77,22
+"Greece",2010,99,77,22
+"Greece",2009,99,77,22
+"Greece",2008,99,77,22
+"Greece",2007,99,77,22
+"Greece",2006,98,0,0
+"Greece",2005,96,0,0
+"Greece",2004,95,0,0
+"Greece",2003,94,0,0
+"Greece",2002,92,0,0
+"Greece",2001,91,0,0
+"Greece",2000,89,0,0
+"Grenada",2021,83,79,4
+"Grenada",2020,83,79,4
+"Grenada",2019,94,82,12
+"Grenada",2018,84,74,10
+"Grenada",2017,85,79,6
+"Grenada",2016,95,85,10
+"Grenada",2015,99,89,10
+"Grenada",2014,94,92,2
+"Grenada",2013,94,85,9
+"Grenada",2012,94,75,19
+"Grenada",2011,95,85,10
+"Grenada",2010,95,86,9
+"Grenada",2009,98,78,20
+"Grenada",2008,99,86,13
+"Grenada",2007,98,86,12
+"Grenada",2006,98,87,11
+"Grenada",2005,99,81,18
+"Grenada",2004,74,61,13
+"Grenada",2003,99,68,31
+"Grenada",2002,96,74,22
+"Grenada",2001,99,0,0
+"Grenada",2000,92,0,0
+"Guatemala",2021,81,72,9
+"Guatemala",2020,88,79,9
+"Guatemala",2019,90,78,12
+"Guatemala",2018,89,78,11
+"Guatemala",2017,94,89,5
+"Guatemala",2016,89,67,22
+"Guatemala",2015,79,0,0
+"Guatemala",2014,68,0,0
+"Guatemala",2013,91,0,0
+"Guatemala",2012,93,0,0
+"Guatemala",2011,89,0,0
+"Guatemala",2010,93,0,0
+"Guatemala",2009,92,0,0
+"Guatemala",2008,96,0,0
+"Guatemala",2007,86,0,0
+"Guatemala",2006,95,0,0
+"Guatemala",2005,93,0,0
+"Guatemala",2004,95,0,0
+"Guatemala",2003,94,0,0
+"Guatemala",2002,92,0,0
+"Guatemala",2001,91,0,0
+"Guatemala",2000,86,0,0
+"Guinea",2021,47,0,0
+"Guinea",2020,47,0,0
+"Guinea",2019,47,0,0
+"Guinea",2018,47,0,0
+"Guinea",2017,47,0,0
+"Guinea",2016,47,0,0
+"Guinea",2015,47,0,0
+"Guinea",2014,50,0,0
+"Guinea",2013,54,0,0
+"Guinea",2012,58,0,0
+"Guinea",2011,62,0,0
+"Guinea",2010,58,0,0
+"Guinea",2009,53,0,0
+"Guinea",2008,55,0,0
+"Guinea",2007,57,0,0
+"Guinea",2006,51,0,0
+"Guinea",2005,51,0,0
+"Guinea",2004,50,0,0
+"Guinea",2003,48,0,0
+"Guinea",2002,46,0,0
+"Guinea",2001,44,0,0
+"Guinea",2000,42,0,0
+"Guinea-Bissau",2021,63,0,0
+"Guinea-Bissau",2020,72,0,0
+"Guinea-Bissau",2019,79,0,0
+"Guinea-Bissau",2018,79,0,0
+"Guinea-Bissau",2017,66,0,0
+"Guinea-Bissau",2016,80,0,0
+"Guinea-Bissau",2015,80,0,0
+"Guinea-Bissau",2014,81,0,0
+"Guinea-Bissau",2013,81,0,0
+"Guinea-Bissau",2012,81,0,0
+"Guinea-Bissau",2011,83,0,0
+"Guinea-Bissau",2010,76,0,0
+"Guinea-Bissau",2009,69,0,0
+"Guinea-Bissau",2008,71,0,0
+"Guinea-Bissau",2007,73,0,0
+"Guinea-Bissau",2006,74,0,0
+"Guinea-Bissau",2005,76,0,0
+"Guinea-Bissau",2004,75,0,0
+"Guinea-Bissau",2003,74,0,0
+"Guinea-Bissau",2002,73,0,0
+"Guinea-Bissau",2001,72,0,0
+"Guinea-Bissau",2000,71,0,0
+"Guyana",2021,94,83,11
+"Guyana",2020,98,97,1
+"Guyana",2019,98,92,6
+"Guyana",2018,98,84,14
+"Guyana",2017,99,93,6
+"Guyana",2016,99,94,5
+"Guyana",2015,99,95,4
+"Guyana",2014,99,91,8
+"Guyana",2013,99,95,4
+"Guyana",2012,99,90,9
+"Guyana",2011,98,84,14
+"Guyana",2010,95,82,13
+"Guyana",2009,97,84,13
+"Guyana",2008,95,84,11
+"Guyana",2007,96,90,6
+"Guyana",2006,90,74,16
+"Guyana",2005,92,72,20
+"Guyana",2004,88,63,25
+"Guyana",2003,89,71,18
+"Guyana",2002,93,80,13
+"Guyana",2001,92,88,4
+"Guyana",2000,86,0,0
+"Haiti",2021,65,41,24
+"Haiti",2020,65,41,24
+"Haiti",2019,65,41,24
+"Haiti",2018,69,38,31
+"Haiti",2017,69,25,44
+"Haiti",2016,69,26,43
+"Haiti",2015,69,0,0
+"Haiti",2014,69,0,0
+"Haiti",2013,68,0,0
+"Haiti",2012,66,0,0
+"Haiti",2011,65,0,0
+"Haiti",2010,64,0,0
+"Haiti",2009,63,0,0
+"Haiti",2008,62,0,0
+"Haiti",2007,60,0,0
+"Haiti",2006,59,0,0
+"Haiti",2005,58,0,0
+"Haiti",2004,57,0,0
+"Haiti",2003,57,0,0
+"Haiti",2002,56,0,0
+"Haiti",2001,55,0,0
+"Haiti",2000,55,0,0
+"Honduras",2021,81,75,6
+"Honduras",2020,82,79,3
+"Honduras",2019,89,85,4
+"Honduras",2018,91,94,-3
+"Honduras",2017,98,0,0
+"Honduras",2016,98,0,0
+"Honduras",2015,98,0,0
+"Honduras",2014,97,0,0
+"Honduras",2013,97,0,0
+"Honduras",2012,97,0,0
+"Honduras",2011,97,0,0
+"Honduras",2010,98,0,0
+"Honduras",2009,98,0,0
+"Honduras",2008,93,0,0
+"Honduras",2007,94,0,0
+"Honduras",2006,95,0,0
+"Honduras",2005,96,0,0
+"Honduras",2004,92,0,0
+"Honduras",2003,95,0,0
+"Honduras",2002,97,0,0
+"Honduras",2001,99,0,0
+"Honduras",2000,98,0,0
+"Hungary",2021,99,99,0
+"Hungary",2020,99,99,0
+"Hungary",2019,99,99,0
+"Hungary",2018,99,99,0
+"Hungary",2017,99,99,0
+"Hungary",2016,99,99,0
+"Hungary",2015,99,99,0
+"Hungary",2014,99,99,0
+"Hungary",2013,99,99,0
+"Hungary",2012,99,99,0
+"Hungary",2011,99,99,0
+"Hungary",2010,99,99,0
+"Hungary",2009,99,99,0
+"Hungary",2008,99,99,0
+"Hungary",2007,99,99,0
+"Hungary",2006,99,99,0
+"Hungary",2005,99,99,0
+"Hungary",2004,99,99,0
+"Hungary",2003,99,99,0
+"Hungary",2002,99,99,0
+"Hungary",2001,99,99,0
+"Hungary",2000,99,99,0
+"Iceland",2021,92,10,82
+"Iceland",2020,93,93,0
+"Iceland",2019,93,94,-1
+"Iceland",2018,93,95,-2
+"Iceland",2017,92,95,-3
+"Iceland",2016,91,95,-4
+"Iceland",2015,93,94,-1
+"Iceland",2014,90,93,-3
+"Iceland",2013,91,94,-3
+"Iceland",2012,90,97,-7
+"Iceland",2011,94,90,4
+"Iceland",2010,93,92,1
+"Iceland",2009,92,93,-1
+"Iceland",2008,96,94,2
+"Iceland",2007,95,95,0
+"Iceland",2006,95,93,2
+"Iceland",2005,90,90,0
+"Iceland",2004,93,89,4
+"Iceland",2003,93,92,1
+"Iceland",2002,91,0,0
+"Iceland",2001,88,0,0
+"Iceland",2000,91,0,0
+"India",2021,89,82,7
+"India",2020,89,81,8
+"India",2019,95,84,11
+"India",2018,93,82,11
+"India",2017,90,80,10
+"India",2016,88,76,12
+"India",2015,87,69,18
+"India",2014,85,60,25
+"India",2013,83,51,32
+"India",2012,83,36,47
+"India",2011,84,27,57
+"India",2010,82,0,0
+"India",2009,78,0,0
+"India",2008,72,0,0
+"India",2007,70,0,0
+"India",2006,69,0,0
+"India",2005,68,0,0
+"India",2004,64,0,0
+"India",2003,60,0,0
+"India",2002,56,0,0
+"India",2001,57,0,0
+"India",2000,56,0,0
+"Indonesia",2021,72,50,22
+"Indonesia",2020,76,60,16
+"Indonesia",2019,88,71,17
+"Indonesia",2018,89,67,22
+"Indonesia",2017,90,63,27
+"Indonesia",2016,88,55,33
+"Indonesia",2015,87,31,56
+"Indonesia",2014,86,28,58
+"Indonesia",2013,87,76,11
+"Indonesia",2012,82,78,4
+"Indonesia",2011,80,76,4
+"Indonesia",2010,78,74,4
+"Indonesia",2009,74,67,7
+"Indonesia",2008,76,66,10
+"Indonesia",2007,76,73,3
+"Indonesia",2006,79,50,29
+"Indonesia",2005,77,23,54
+"Indonesia",2004,76,29,47
+"Indonesia",2003,74,21,53
+"Indonesia",2002,72,0,0
+"Indonesia",2001,76,0,0
+"Indonesia",2000,76,0,0
+"Iran (Islamic Republic of)",2021,99,98,1
+"Iran (Islamic Republic of)",2020,99,98,1
+"Iran (Islamic Republic of)",2019,99,98,1
+"Iran (Islamic Republic of)",2018,99,98,1
+"Iran (Islamic Republic of)",2017,99,98,1
+"Iran (Islamic Republic of)",2016,99,98,1
+"Iran (Islamic Republic of)",2015,99,98,1
+"Iran (Islamic Republic of)",2014,99,98,1
+"Iran (Islamic Republic of)",2013,98,97,1
+"Iran (Islamic Republic of)",2012,98,97,1
+"Iran (Islamic Republic of)",2011,99,99,0
+"Iran (Islamic Republic of)",2010,99,99,0
+"Iran (Islamic Republic of)",2009,99,99,0
+"Iran (Islamic Republic of)",2008,98,96,2
+"Iran (Islamic Republic of)",2007,97,97,0
+"Iran (Islamic Republic of)",2006,99,98,1
+"Iran (Islamic Republic of)",2005,94,92,2
+"Iran (Islamic Republic of)",2004,96,99,-3
+"Iran (Islamic Republic of)",2003,99,96,3
+"Iran (Islamic Republic of)",2002,99,96,3
+"Iran (Islamic Republic of)",2001,96,94,2
+"Iran (Islamic Republic of)",2000,99,99,0
+"Iraq",2021,75,84,-9
+"Iraq",2020,76,93,-17
+"Iraq",2019,82,86,-4
+"Iraq",2018,85,83,2
+"Iraq",2017,81,84,-3
+"Iraq",2016,79,75,4
+"Iraq",2015,71,76,-5
+"Iraq",2014,70,67,3
+"Iraq",2013,73,57,16
+"Iraq",2012,74,68,6
+"Iraq",2011,80,77,3
+"Iraq",2010,75,77,-2
+"Iraq",2009,81,87,-6
+"Iraq",2008,75,76,-1
+"Iraq",2007,64,64,0
+"Iraq",2006,62,52,10
+"Iraq",2005,69,58,11
+"Iraq",2004,69,41,28
+"Iraq",2003,73,45,28
+"Iraq",2002,77,48,29
+"Iraq",2001,82,52,30
+"Iraq",2000,86,0,0
+"Ireland",2021,90,0,0
+"Ireland",2020,92,0,0
+"Ireland",2019,91,0,0
+"Ireland",2018,92,0,0
+"Ireland",2017,92,0,0
+"Ireland",2016,92,0,0
+"Ireland",2015,93,0,0
+"Ireland",2014,93,0,0
+"Ireland",2013,93,0,0
+"Ireland",2012,92,0,0
+"Ireland",2011,92,0,0
+"Ireland",2010,90,0,0
+"Ireland",2009,90,0,0
+"Ireland",2008,89,0,0
+"Ireland",2007,87,0,0
+"Ireland",2006,86,0,0
+"Ireland",2005,84,0,0
+"Ireland",2004,81,0,0
+"Ireland",2003,78,0,0
+"Ireland",2002,73,0,0
+"Ireland",2001,73,0,0
+"Ireland",2000,79,0,0
+"Israel",2021,99,93,6
+"Israel",2020,99,96,3
+"Israel",2019,99,96,3
+"Israel",2018,98,96,2
+"Israel",2017,98,96,2
+"Israel",2016,97,97,0
+"Israel",2015,98,97,1
+"Israel",2014,97,96,1
+"Israel",2013,98,95,3
+"Israel",2012,96,89,7
+"Israel",2011,97,87,10
+"Israel",2010,96,93,3
+"Israel",2009,97,92,5
+"Israel",2008,98,91,7
+"Israel",2007,97,90,7
+"Israel",2006,96,96,0
+"Israel",2005,94,96,-2
+"Israel",2004,97,97,0
+"Israel",2003,96,97,-1
+"Israel",2002,95,97,-2
+"Israel",2001,95,97,-2
+"Israel",2000,95,0,0
+"Italy",2021,92,86,6
+"Italy",2020,92,86,6
+"Italy",2019,94,88,6
+"Italy",2018,93,89,4
+"Italy",2017,92,86,6
+"Italy",2016,87,82,5
+"Italy",2015,85,83,2
+"Italy",2014,87,83,4
+"Italy",2013,90,84,6
+"Italy",2012,90,0,0
+"Italy",2011,90,0,0
+"Italy",2010,91,0,0
+"Italy",2009,90,0,0
+"Italy",2008,90,0,0
+"Italy",2007,90,0,0
+"Italy",2006,88,0,0
+"Italy",2005,87,0,0
+"Italy",2004,86,0,0
+"Italy",2003,84,0,0
+"Italy",2002,81,0,0
+"Italy",2001,77,0,0
+"Italy",2000,74,0,0
+"Jamaica",2021,88,85,3
+"Jamaica",2020,93,89,4
+"Jamaica",2019,94,92,2
+"Jamaica",2018,89,82,7
+"Jamaica",2017,95,95,0
+"Jamaica",2016,95,85,10
+"Jamaica",2015,91,83,8
+"Jamaica",2014,92,72,20
+"Jamaica",2013,94,71,23
+"Jamaica",2012,93,76,17
+"Jamaica",2011,88,60,28
+"Jamaica",2010,89,56,33
+"Jamaica",2009,88,78,10
+"Jamaica",2008,88,80,8
+"Jamaica",2007,76,84,-8
+"Jamaica",2006,87,88,-1
+"Jamaica",2005,84,91,-7
+"Jamaica",2004,86,95,-9
+"Jamaica",2003,78,95,-17
+"Jamaica",2002,86,96,-10
+"Jamaica",2001,85,96,-11
+"Jamaica",2000,88,0,0
+"Japan",2021,98,95,3
+"Japan",2020,98,95,3
+"Japan",2019,96,93,3
+"Japan",2018,97,93,4
+"Japan",2017,97,95,2
+"Japan",2016,96,93,3
+"Japan",2015,96,93,3
+"Japan",2014,98,94,4
+"Japan",2013,95,93,2
+"Japan",2012,96,92,4
+"Japan",2011,94,92,2
+"Japan",2010,94,97,-3
+"Japan",2009,94,92,2
+"Japan",2008,95,78,17
+"Japan",2007,96,0,0
+"Japan",2006,97,0,0
+"Japan",2005,98,0,0
+"Japan",2004,98,0,0
+"Japan",2003,98,0,0
+"Japan",2002,98,0,0
+"Japan",2001,98,0,0
+"Japan",2000,96,0,0
+"Jordan",2021,76,90,-14
+"Jordan",2020,76,90,-14
+"Jordan",2019,87,93,-6
+"Jordan",2018,92,96,-4
+"Jordan",2017,93,99,-6
+"Jordan",2016,96,99,-3
+"Jordan",2015,94,96,-2
+"Jordan",2014,98,98,0
+"Jordan",2013,97,98,-1
+"Jordan",2012,98,96,2
+"Jordan",2011,98,95,3
+"Jordan",2010,98,95,3
+"Jordan",2009,95,90,5
+"Jordan",2008,95,90,5
+"Jordan",2007,95,97,-2
+"Jordan",2006,99,88,11
+"Jordan",2005,95,92,3
+"Jordan",2004,99,98,1
+"Jordan",2003,96,91,5
+"Jordan",2002,95,90,5
+"Jordan",2001,99,87,12
+"Jordan",2000,94,83,11
+"Kazakhstan",2021,97,96,1
+"Kazakhstan",2020,93,91,2
+"Kazakhstan",2019,99,98,1
+"Kazakhstan",2018,99,98,1
+"Kazakhstan",2017,99,99,0
+"Kazakhstan",2016,99,99,0
+"Kazakhstan",2015,99,98,1
+"Kazakhstan",2014,99,99,0
+"Kazakhstan",2013,99,99,0
+"Kazakhstan",2012,96,97,-1
+"Kazakhstan",2011,99,99,0
+"Kazakhstan",2010,99,99,0
+"Kazakhstan",2009,99,99,0
+"Kazakhstan",2008,99,99,0
+"Kazakhstan",2007,99,99,0
+"Kazakhstan",2006,99,99,0
+"Kazakhstan",2005,99,96,3
+"Kazakhstan",2004,99,99,0
+"Kazakhstan",2003,99,99,0
+"Kazakhstan",2002,95,98,-3
+"Kazakhstan",2001,95,95,0
+"Kazakhstan",2000,99,98,1
+"Kenya",2021,89,57,32
+"Kenya",2020,88,53,35
+"Kenya",2019,89,49,40
+"Kenya",2018,89,45,44
+"Kenya",2017,89,35,54
+"Kenya",2016,96,32,64
+"Kenya",2015,96,28,68
+"Kenya",2014,95,0,0
+"Kenya",2013,94,0,0
+"Kenya",2012,93,0,0
+"Kenya",2011,87,0,0
+"Kenya",2010,86,0,0
+"Kenya",2009,88,0,0
+"Kenya",2008,90,0,0
+"Kenya",2007,80,0,0
+"Kenya",2006,77,0,0
+"Kenya",2005,69,0,0
+"Kenya",2004,73,0,0
+"Kenya",2003,72,0,0
+"Kenya",2002,78,0,0
+"Kenya",2001,77,0,0
+"Kenya",2000,78,0,0
+"Kiribati",2021,80,58,22
+"Kiribati",2020,82,57,25
+"Kiribati",2019,94,91,3
+"Kiribati",2018,84,85,-1
+"Kiribati",2017,81,79,2
+"Kiribati",2016,80,79,1
+"Kiribati",2015,84,76,8
+"Kiribati",2014,88,80,8
+"Kiribati",2013,91,84,7
+"Kiribati",2012,91,9,82
+"Kiribati",2011,90,61,29
+"Kiribati",2010,89,21,68
+"Kiribati",2009,82,35,47
+"Kiribati",2008,72,0,0
+"Kiribati",2007,93,0,0
+"Kiribati",2006,61,0,0
+"Kiribati",2005,85,0,0
+"Kiribati",2004,56,0,0
+"Kiribati",2003,72,0,0
+"Kiribati",2002,88,0,0
+"Kiribati",2001,76,0,0
+"Kiribati",2000,80,0,0
+"Kuwait",2021,94,94,0
+"Kuwait",2020,95,94,1
+"Kuwait",2019,97,94,3
+"Kuwait",2018,98,94,4
+"Kuwait",2017,99,99,0
+"Kuwait",2016,99,99,0
+"Kuwait",2015,93,96,-3
+"Kuwait",2014,94,86,8
+"Kuwait",2013,99,99,0
+"Kuwait",2012,99,99,0
+"Kuwait",2011,99,99,0
+"Kuwait",2010,98,99,-1
+"Kuwait",2009,99,94,5
+"Kuwait",2008,99,86,13
+"Kuwait",2007,99,90,9
+"Kuwait",2006,99,96,3
+"Kuwait",2005,99,77,22
+"Kuwait",2004,97,0,0
+"Kuwait",2003,97,0,0
+"Kuwait",2002,97,0,0
+"Kuwait",2001,99,0,0
+"Kuwait",2000,99,0,0
+"Kyrgyzstan",2021,93,97,-4
+"Kyrgyzstan",2020,92,93,-1
+"Kyrgyzstan",2019,96,98,-2
+"Kyrgyzstan",2018,96,96,0
+"Kyrgyzstan",2017,95,96,-1
+"Kyrgyzstan",2016,97,98,-1
+"Kyrgyzstan",2015,99,96,3
+"Kyrgyzstan",2014,96,97,-1
+"Kyrgyzstan",2013,99,97,2
+"Kyrgyzstan",2012,98,98,0
+"Kyrgyzstan",2011,97,98,-1
+"Kyrgyzstan",2010,99,98,1
+"Kyrgyzstan",2009,99,98,1
+"Kyrgyzstan",2008,99,97,2
+"Kyrgyzstan",2007,99,95,4
+"Kyrgyzstan",2006,97,97,0
+"Kyrgyzstan",2005,99,98,1
+"Kyrgyzstan",2004,99,98,1
+"Kyrgyzstan",2003,99,98,1
+"Kyrgyzstan",2002,98,98,0
+"Kyrgyzstan",2001,99,98,1
+"Kyrgyzstan",2000,98,96,2
+"Lao People's Democratic Republic",2021,73,50,23
+"Lao People's Democratic Republic",2020,79,64,15
+"Lao People's Democratic Republic",2019,83,56,27
+"Lao People's Democratic Republic",2018,86,70,16
+"Lao People's Democratic Republic",2017,86,1,85
+"Lao People's Democratic Republic",2016,81,0,0
+"Lao People's Democratic Republic",2015,81,0,0
+"Lao People's Democratic Republic",2014,81,0,0
+"Lao People's Democratic Republic",2013,78,0,0
+"Lao People's Democratic Republic",2012,69,0,0
+"Lao People's Democratic Republic",2011,67,0,0
+"Lao People's Democratic Republic",2010,64,0,0
+"Lao People's Democratic Republic",2009,59,0,0
+"Lao People's Democratic Republic",2008,52,0,0
+"Lao People's Democratic Republic",2007,40,0,0
+"Lao People's Democratic Republic",2006,48,0,0
+"Lao People's Democratic Republic",2005,41,0,0
+"Lao People's Democratic Republic",2004,36,0,0
+"Lao People's Democratic Republic",2003,42,0,0
+"Lao People's Democratic Republic",2002,55,0,0
+"Lao People's Democratic Republic",2001,50,0,0
+"Lao People's Democratic Republic",2000,42,0,0
+"Latvia",2021,97,85,12
+"Latvia",2020,99,94,5
+"Latvia",2019,99,96,3
+"Latvia",2018,98,94,4
+"Latvia",2017,96,89,7
+"Latvia",2016,93,89,4
+"Latvia",2015,96,92,4
+"Latvia",2014,95,89,6
+"Latvia",2013,96,92,4
+"Latvia",2012,90,92,-2
+"Latvia",2011,92,92,0
+"Latvia",2010,95,93,2
+"Latvia",2009,92,92,0
+"Latvia",2008,96,94,2
+"Latvia",2007,95,98,-3
+"Latvia",2006,98,99,-1
+"Latvia",2005,98,99,-1
+"Latvia",2004,98,98,0
+"Latvia",2003,98,97,1
+"Latvia",2002,98,96,2
+"Latvia",2001,98,95,3
+"Latvia",2000,97,90,7
+"Lebanon",2021,67,59,8
+"Lebanon",2020,74,64,10
+"Lebanon",2019,82,63,19
+"Lebanon",2018,82,63,19
+"Lebanon",2017,82,63,19
+"Lebanon",2016,82,63,19
+"Lebanon",2015,82,63,19
+"Lebanon",2014,82,63,19
+"Lebanon",2013,82,65,17
+"Lebanon",2012,81,68,13
+"Lebanon",2011,81,70,11
+"Lebanon",2010,80,73,7
+"Lebanon",2009,80,75,5
+"Lebanon",2008,79,65,14
+"Lebanon",2007,74,55,19
+"Lebanon",2006,69,45,24
+"Lebanon",2005,63,34,29
+"Lebanon",2004,58,24,34
+"Lebanon",2003,53,14,39
+"Lebanon",2002,59,28,31
+"Lebanon",2001,65,42,23
+"Lebanon",2000,71,56,15
+"Lesotho",2021,90,82,8
+"Lesotho",2020,90,82,8
+"Lesotho",2019,90,82,8
+"Lesotho",2018,90,82,8
+"Lesotho",2017,90,82,8
+"Lesotho",2016,90,82,8
+"Lesotho",2015,93,82,11
+"Lesotho",2014,92,82,10
+"Lesotho",2013,90,82,8
+"Lesotho",2012,91,82,9
+"Lesotho",2011,92,82,10
+"Lesotho",2010,88,81,7
+"Lesotho",2009,84,81,3
+"Lesotho",2008,80,80,0
+"Lesotho",2007,81,80,1
+"Lesotho",2006,82,80,2
+"Lesotho",2005,83,68,15
+"Lesotho",2004,84,56,28
+"Lesotho",2003,85,47,38
+"Lesotho",2002,78,50,28
+"Lesotho",2001,70,46,24
+"Lesotho",2000,74,0,0
+"Liberia",2021,58,35,23
+"Liberia",2020,61,30,31
+"Liberia",2019,68,13,55
+"Liberia",2018,74,0,0
+"Liberia",2017,75,0,0
+"Liberia",2016,70,0,0
+"Liberia",2015,64,0,0
+"Liberia",2014,58,0,0
+"Liberia",2013,74,0,0
+"Liberia",2012,80,0,0
+"Liberia",2011,71,0,0
+"Liberia",2010,65,0,0
+"Liberia",2009,83,0,0
+"Liberia",2008,76,0,0
+"Liberia",2007,71,0,0
+"Liberia",2006,63,0,0
+"Liberia",2005,62,0,0
+"Liberia",2004,41,0,0
+"Liberia",2003,47,0,0
+"Liberia",2002,52,0,0
+"Liberia",2001,58,0,0
+"Liberia",2000,63,0,0
+"Libya",2021,73,72,1
+"Libya",2020,73,72,1
+"Libya",2019,73,72,1
+"Libya",2018,73,72,1
+"Libya",2017,94,94,0
+"Libya",2016,97,96,1
+"Libya",2015,98,97,1
+"Libya",2014,93,92,1
+"Libya",2013,96,95,1
+"Libya",2012,98,97,1
+"Libya",2011,98,97,1
+"Libya",2010,98,97,1
+"Libya",2009,98,97,1
+"Libya",2008,98,97,1
+"Libya",2007,98,97,1
+"Libya",2006,98,96,2
+"Libya",2005,97,95,2
+"Libya",2004,99,95,4
+"Libya",2003,96,90,6
+"Libya",2002,91,86,5
+"Libya",2001,93,81,12
+"Libya",2000,93,0,0
+"Lithuania",2021,88,88,0
+"Lithuania",2020,90,91,-1
+"Lithuania",2019,93,93,0
+"Lithuania",2018,92,92,0
+"Lithuania",2017,94,92,2
+"Lithuania",2016,94,92,2
+"Lithuania",2015,94,92,2
+"Lithuania",2014,93,92,1
+"Lithuania",2013,93,92,1
+"Lithuania",2012,93,93,0
+"Lithuania",2011,94,94,0
+"Lithuania",2010,96,95,1
+"Lithuania",2009,96,94,2
+"Lithuania",2008,97,96,1
+"Lithuania",2007,97,96,1
+"Lithuania",2006,97,94,3
+"Lithuania",2005,97,95,2
+"Lithuania",2004,98,93,5
+"Lithuania",2003,98,93,5
+"Lithuania",2002,98,95,3
+"Lithuania",2001,97,96,1
+"Lithuania",2000,97,97,0
+"Luxembourg",2021,99,90,9
+"Luxembourg",2020,99,90,9
+"Luxembourg",2019,99,90,9
+"Luxembourg",2018,99,90,9
+"Luxembourg",2017,99,86,13
+"Luxembourg",2016,99,86,13
+"Luxembourg",2015,99,86,13
+"Luxembourg",2014,99,86,13
+"Luxembourg",2013,99,86,13
+"Luxembourg",2012,99,86,13
+"Luxembourg",2011,96,0,0
+"Luxembourg",2010,96,0,0
+"Luxembourg",2009,96,0,0
+"Luxembourg",2008,96,0,0
+"Luxembourg",2007,96,0,0
+"Luxembourg",2006,95,0,0
+"Luxembourg",2005,95,0,0
+"Luxembourg",2004,95,0,0
+"Luxembourg",2003,95,0,0
+"Luxembourg",2002,94,0,0
+"Luxembourg",2001,94,0,0
+"Luxembourg",2000,93,0,0
+"Madagascar",2021,39,24,15
+"Madagascar",2020,50,14,36
+"Madagascar",2019,55,0,0
+"Madagascar",2018,52,0,0
+"Madagascar",2017,55,0,0
+"Madagascar",2016,62,0,0
+"Madagascar",2015,60,0,0
+"Madagascar",2014,66,0,0
+"Madagascar",2013,64,0,0
+"Madagascar",2012,62,0,0
+"Madagascar",2011,62,0,0
+"Madagascar",2010,66,0,0
+"Madagascar",2009,63,0,0
+"Madagascar",2008,70,0,0
+"Madagascar",2007,81,0,0
+"Madagascar",2006,71,0,0
+"Madagascar",2005,74,0,0
+"Madagascar",2004,79,0,0
+"Madagascar",2003,65,0,0
+"Madagascar",2002,61,0,0
+"Madagascar",2001,59,0,0
+"Madagascar",2000,57,0,0
+"Malawi",2021,90,74,16
+"Malawi",2020,90,75,15
+"Malawi",2019,92,75,17
+"Malawi",2018,87,72,15
+"Malawi",2017,83,67,16
+"Malawi",2016,81,61,20
+"Malawi",2015,87,8,79
+"Malawi",2014,85,0,0
+"Malawi",2013,88,0,0
+"Malawi",2012,90,0,0
+"Malawi",2011,96,0,0
+"Malawi",2010,93,0,0
+"Malawi",2009,92,0,0
+"Malawi",2008,88,0,0
+"Malawi",2007,83,0,0
+"Malawi",2006,85,0,0
+"Malawi",2005,82,0,0
+"Malawi",2004,80,0,0
+"Malawi",2003,77,0,0
+"Malawi",2002,69,0,0
+"Malawi",2001,81,0,0
+"Malawi",2000,73,0,0
+"Malaysia",2021,96,84,12
+"Malaysia",2020,95,84,11
+"Malaysia",2019,97,87,10
+"Malaysia",2018,96,88,8
+"Malaysia",2017,93,99,-6
+"Malaysia",2016,93,99,-6
+"Malaysia",2015,93,99,-6
+"Malaysia",2014,94,99,-5
+"Malaysia",2013,95,99,-4
+"Malaysia",2012,95,99,-4
+"Malaysia",2011,95,95,0
+"Malaysia",2010,95,95,0
+"Malaysia",2009,95,95,0
+"Malaysia",2008,95,93,2
+"Malaysia",2007,95,92,3
+"Malaysia",2006,95,90,5
+"Malaysia",2005,96,91,5
+"Malaysia",2004,95,0,0
+"Malaysia",2003,93,0,0
+"Malaysia",2002,94,0,0
+"Malaysia",2001,95,0,0
+"Malaysia",2000,96,0,0
+"Maldives",2021,99,96,3
+"Maldives",2020,99,96,3
+"Maldives",2019,99,96,3
+"Maldives",2018,99,99,0
+"Maldives",2017,99,99,0
+"Maldives",2016,99,99,0
+"Maldives",2015,99,99,0
+"Maldives",2014,99,97,2
+"Maldives",2013,99,99,0
+"Maldives",2012,98,99,-1
+"Maldives",2011,96,96,0
+"Maldives",2010,97,96,1
+"Maldives",2009,98,96,2
+"Maldives",2008,97,76,21
+"Maldives",2007,97,56,41
+"Maldives",2006,97,0,0
+"Maldives",2005,97,0,0
+"Maldives",2004,97,0,0
+"Maldives",2003,96,0,0
+"Maldives",2002,97,0,0
+"Maldives",2001,98,0,0
+"Maldives",2000,99,0,0
+"Mali",2021,70,33,37
+"Mali",2020,62,26,36
+"Mali",2019,70,4,66
+"Mali",2018,70,0,0
+"Mali",2017,70,0,0
+"Mali",2016,70,0,0
+"Mali",2015,66,0,0
+"Mali",2014,61,0,0
+"Mali",2013,62,0,0
+"Mali",2012,67,0,0
+"Mali",2011,72,0,0
+"Mali",2010,78,0,0
+"Mali",2009,73,0,0
+"Mali",2008,71,0,0
+"Mali",2007,66,0,0
+"Mali",2006,68,0,0
+"Mali",2005,73,0,0
+"Mali",2004,63,0,0
+"Mali",2003,57,0,0
+"Mali",2002,56,0,0
+"Mali",2001,54,0,0
+"Mali",2000,49,0,0
+"Malta",2021,90,93,-3
+"Malta",2020,95,99,-4
+"Malta",2019,96,95,1
+"Malta",2018,96,95,1
+"Malta",2017,91,83,8
+"Malta",2016,93,86,7
+"Malta",2015,89,91,-2
+"Malta",2014,98,94,4
+"Malta",2013,99,88,11
+"Malta",2012,93,91,2
+"Malta",2011,84,85,-1
+"Malta",2010,73,85,-12
+"Malta",2009,82,85,-3
+"Malta",2008,78,83,-5
+"Malta",2007,79,77,2
+"Malta",2006,94,86,8
+"Malta",2005,86,60,26
+"Malta",2004,94,31,63
+"Malta",2003,90,2,88
+"Malta",2002,65,0,0
+"Malta",2001,70,0,0
+"Malta",2000,74,0,0
+"Marshall Islands",2021,85,58,27
+"Marshall Islands",2020,89,68,21
+"Marshall Islands",2019,85,64,21
+"Marshall Islands",2018,83,61,22
+"Marshall Islands",2017,83,62,21
+"Marshall Islands",2016,75,49,26
+"Marshall Islands",2015,75,70,5
+"Marshall Islands",2014,79,53,26
+"Marshall Islands",2013,79,56,23
+"Marshall Islands",2012,78,58,20
+"Marshall Islands",2011,88,74,14
+"Marshall Islands",2010,97,90,7
+"Marshall Islands",2009,78,66,12
+"Marshall Islands",2008,86,79,7
+"Marshall Islands",2007,94,91,3
+"Marshall Islands",2006,96,60,36
+"Marshall Islands",2005,86,71,15
+"Marshall Islands",2004,70,92,-22
+"Marshall Islands",2003,90,90,0
+"Marshall Islands",2002,80,70,10
+"Marshall Islands",2001,64,6,58
+"Marshall Islands",2000,94,6,88
+"Mauritania",2021,63,0,0
+"Mauritania",2020,70,0,0
+"Mauritania",2019,75,0,0
+"Mauritania",2018,78,0,0
+"Mauritania",2017,75,0,0
+"Mauritania",2016,73,0,0
+"Mauritania",2015,70,0,0
+"Mauritania",2014,75,0,0
+"Mauritania",2013,80,0,0
+"Mauritania",2012,75,0,0
+"Mauritania",2011,67,0,0
+"Mauritania",2010,67,0,0
+"Mauritania",2009,59,0,0
+"Mauritania",2008,65,0,0
+"Mauritania",2007,67,0,0
+"Mauritania",2006,62,0,0
+"Mauritania",2005,65,0,0
+"Mauritania",2004,73,0,0
+"Mauritania",2003,84,0,0
+"Mauritania",2002,87,0,0
+"Mauritania",2001,58,0,0
+"Mauritania",2000,46,0,0
+"Mauritius",2021,77,64,13
+"Mauritius",2020,89,87,2
+"Mauritius",2019,99,99,0
+"Mauritius",2018,99,99,0
+"Mauritius",2017,89,95,-6
+"Mauritius",2016,92,92,0
+"Mauritius",2015,99,96,3
+"Mauritius",2014,98,85,13
+"Mauritius",2013,99,85,14
+"Mauritius",2012,99,90,9
+"Mauritius",2011,99,89,10
+"Mauritius",2010,99,90,9
+"Mauritius",2009,99,85,14
+"Mauritius",2008,98,83,15
+"Mauritius",2007,98,80,18
+"Mauritius",2006,99,85,14
+"Mauritius",2005,98,78,20
+"Mauritius",2004,98,80,18
+"Mauritius",2003,91,0,0
+"Mauritius",2002,84,0,0
+"Mauritius",2001,90,0,0
+"Mauritius",2000,84,0,0
+"Mexico",2021,99,97,2
+"Mexico",2020,92,79,13
+"Mexico",2019,73,55,18
+"Mexico",2018,97,99,-2
+"Mexico",2017,76,62,14
+"Mexico",2016,96,98,-2
+"Mexico",2015,97,96,1
+"Mexico",2014,97,95,2
+"Mexico",2013,89,76,13
+"Mexico",2012,99,92,7
+"Mexico",2011,98,97,1
+"Mexico",2010,95,91,4
+"Mexico",2009,96,92,4
+"Mexico",2008,96,94,2
+"Mexico",2007,96,85,11
+"Mexico",2006,96,91,5
+"Mexico",2005,96,97,-1
+"Mexico",2004,96,97,-1
+"Mexico",2003,96,96,0
+"Mexico",2002,96,89,7
+"Mexico",2001,95,99,-4
+"Mexico",2000,96,98,-2
+"Micronesia (Federated States of)",2021,64,38,26
+"Micronesia (Federated States of)",2020,79,62,17
+"Micronesia (Federated States of)",2019,78,52,26
+"Micronesia (Federated States of)",2018,73,48,25
+"Micronesia (Federated States of)",2017,76,52,24
+"Micronesia (Federated States of)",2016,70,45,25
+"Micronesia (Federated States of)",2015,74,74,0
+"Micronesia (Federated States of)",2014,83,75,8
+"Micronesia (Federated States of)",2013,91,75,16
+"Micronesia (Federated States of)",2012,91,70,21
+"Micronesia (Federated States of)",2011,92,75,17
+"Micronesia (Federated States of)",2010,80,75,5
+"Micronesia (Federated States of)",2009,86,82,4
+"Micronesia (Federated States of)",2008,86,84,2
+"Micronesia (Federated States of)",2007,92,86,6
+"Micronesia (Federated States of)",2006,83,85,-2
+"Micronesia (Federated States of)",2005,96,84,12
+"Micronesia (Federated States of)",2004,85,74,11
+"Micronesia (Federated States of)",2003,91,66,25
+"Micronesia (Federated States of)",2002,88,65,23
+"Micronesia (Federated States of)",2001,84,64,20
+"Micronesia (Federated States of)",2000,85,50,35
+"Monaco",2021,88,80,8
+"Monaco",2020,88,80,8
+"Monaco",2019,88,79,9
+"Monaco",2018,88,79,9
+"Monaco",2017,88,79,9
+"Monaco",2016,89,79,10
+"Monaco",2015,89,79,10
+"Monaco",2014,90,79,11
+"Monaco",2013,91,0,0
+"Monaco",2012,91,0,0
+"Monaco",2011,91,0,0
+"Monaco",2010,93,0,0
+"Monaco",2009,92,0,0
+"Monaco",2008,94,0,0
+"Monaco",2007,95,0,0
+"Monaco",2006,94,0,0
+"Monaco",2005,96,0,0
+"Monaco",2004,96,0,0
+"Monaco",2003,97,0,0
+"Monaco",2002,97,0,0
+"Monaco",2001,98,0,0
+"Monaco",2000,98,0,0
+"Mongolia",2021,95,94,1
+"Mongolia",2020,97,96,1
+"Mongolia",2019,98,98,0
+"Mongolia",2018,99,98,1
+"Mongolia",2017,99,98,1
+"Mongolia",2016,98,90,8
+"Mongolia",2015,98,98,0
+"Mongolia",2014,98,98,0
+"Mongolia",2013,97,97,0
+"Mongolia",2012,99,98,1
+"Mongolia",2011,98,98,0
+"Mongolia",2010,97,95,2
+"Mongolia",2009,94,97,-3
+"Mongolia",2008,97,96,1
+"Mongolia",2007,98,97,1
+"Mongolia",2006,99,96,3
+"Mongolia",2005,97,98,-1
+"Mongolia",2004,99,98,1
+"Mongolia",2003,98,98,0
+"Mongolia",2002,98,96,2
+"Mongolia",2001,95,95,0
+"Mongolia",2000,92,75,17
+"Montenegro",2021,18,79,-61
+"Montenegro",2020,24,76,-52
+"Montenegro",2019,33,81,-48
+"Montenegro",2018,42,86,-44
+"Montenegro",2017,58,83,-25
+"Montenegro",2016,47,86,-39
+"Montenegro",2015,64,94,-30
+"Montenegro",2014,76,95,-19
+"Montenegro",2013,88,94,-6
+"Montenegro",2012,90,97,-7
+"Montenegro",2011,91,97,-6
+"Montenegro",2010,90,97,-7
+"Montenegro",2009,86,96,-10
+"Montenegro",2008,89,96,-7
+"Montenegro",2007,90,95,-5
+"Montenegro",2006,90,0,0
+"Montenegro",2005,0,0,0
+"Montenegro",2004,0,0,0
+"Montenegro",2003,0,0,0
+"Montenegro",2002,0,0,0
+"Montenegro",2001,0,0,0
+"Montenegro",2000,0,0,0
+"Morocco",2021,99,99,0
+"Morocco",2020,99,99,0
+"Morocco",2019,99,99,0
+"Morocco",2018,99,99,0
+"Morocco",2017,99,99,0
+"Morocco",2016,99,99,0
+"Morocco",2015,99,95,4
+"Morocco",2014,99,54,45
+"Morocco",2013,99,0,0
+"Morocco",2012,99,0,0
+"Morocco",2011,99,0,0
+"Morocco",2010,98,0,0
+"Morocco",2009,98,0,0
+"Morocco",2008,96,0,0
+"Morocco",2007,95,92,3
+"Morocco",2006,95,92,3
+"Morocco",2005,97,92,5
+"Morocco",2004,95,91,4
+"Morocco",2003,90,0,0
+"Morocco",2002,94,0,0
+"Morocco",2001,96,0,0
+"Morocco",2000,93,0,0
+"Mozambique",2021,84,70,14
+"Mozambique",2020,81,62,19
+"Mozambique",2019,87,64,23
+"Mozambique",2018,87,58,29
+"Mozambique",2017,87,45,42
+"Mozambique",2016,87,36,51
+"Mozambique",2015,87,0,0
+"Mozambique",2014,87,0,0
+"Mozambique",2013,86,0,0
+"Mozambique",2012,85,0,0
+"Mozambique",2011,83,0,0
+"Mozambique",2010,82,0,0
+"Mozambique",2009,80,0,0
+"Mozambique",2008,77,0,0
+"Mozambique",2007,75,0,0
+"Mozambique",2006,76,0,0
+"Mozambique",2005,78,0,0
+"Mozambique",2004,79,0,0
+"Mozambique",2003,80,0,0
+"Mozambique",2002,77,0,0
+"Mozambique",2001,74,0,0
+"Mozambique",2000,71,0,0
+"Myanmar",2021,44,42,2
+"Myanmar",2020,91,90,1
+"Myanmar",2019,84,80,4
+"Myanmar",2018,93,87,6
+"Myanmar",2017,83,80,3
+"Myanmar",2016,91,86,5
+"Myanmar",2015,84,78,6
+"Myanmar",2014,88,82,6
+"Myanmar",2013,86,80,6
+"Myanmar",2012,84,0,0
+"Myanmar",2011,88,80,8
+"Myanmar",2010,88,75,13
+"Myanmar",2009,87,65,22
+"Myanmar",2008,82,57,25
+"Myanmar",2007,81,0,0
+"Myanmar",2006,78,0,0
+"Myanmar",2005,84,0,0
+"Myanmar",2004,86,0,0
+"Myanmar",2003,80,0,0
+"Myanmar",2002,77,0,0
+"Myanmar",2001,73,0,0
+"Myanmar",2000,84,0,0
+"Namibia",2021,90,63,27
+"Namibia",2020,90,63,27
+"Namibia",2019,80,56,24
+"Namibia",2018,82,50,32
+"Namibia",2017,80,32,48
+"Namibia",2016,75,0,0
+"Namibia",2015,85,0,0
+"Namibia",2014,83,0,0
+"Namibia",2013,82,0,0
+"Namibia",2012,76,0,0
+"Namibia",2011,74,0,0
+"Namibia",2010,75,0,0
+"Namibia",2009,76,0,0
+"Namibia",2008,73,0,0
+"Namibia",2007,69,0,0
+"Namibia",2006,63,0,0
+"Namibia",2005,73,0,0
+"Namibia",2004,70,0,0
+"Namibia",2003,70,0,0
+"Namibia",2002,68,0,0
+"Namibia",2001,58,0,0
+"Namibia",2000,69,0,0
+"Nauru",2021,98,97,1
+"Nauru",2020,98,97,1
+"Nauru",2019,95,95,0
+"Nauru",2018,99,94,5
+"Nauru",2017,95,94,1
+"Nauru",2016,98,97,1
+"Nauru",2015,98,96,2
+"Nauru",2014,98,94,4
+"Nauru",2013,97,88,9
+"Nauru",2012,96,81,15
+"Nauru",2011,99,99,0
+"Nauru",2010,99,99,0
+"Nauru",2009,99,92,7
+"Nauru",2008,99,99,0
+"Nauru",2007,99,99,0
+"Nauru",2006,99,97,2
+"Nauru",2005,80,50,30
+"Nauru",2004,67,60,7
+"Nauru",2003,53,72,-19
+"Nauru",2002,40,83,-43
+"Nauru",2001,95,95,0
+"Nauru",2000,8,0,0
+"Nepal",2021,90,87,3
+"Nepal",2020,87,74,13
+"Nepal",2019,92,76,16
+"Nepal",2018,91,69,22
+"Nepal",2017,90,59,31
+"Nepal",2016,83,25,58
+"Nepal",2015,85,0,0
+"Nepal",2014,88,0,0
+"Nepal",2013,88,0,0
+"Nepal",2012,86,0,0
+"Nepal",2011,88,0,0
+"Nepal",2010,86,0,0
+"Nepal",2009,90,0,0
+"Nepal",2008,79,0,0
+"Nepal",2007,81,0,0
+"Nepal",2006,85,0,0
+"Nepal",2005,74,0,0
+"Nepal",2004,73,0,0
+"Nepal",2003,75,0,0
+"Nepal",2002,71,0,0
+"Nepal",2001,71,0,0
+"Nepal",2000,71,0,0
+"Netherlands",2021,93,90,3
+"Netherlands",2020,94,89,5
+"Netherlands",2019,94,90,4
+"Netherlands",2018,93,89,4
+"Netherlands",2017,93,90,3
+"Netherlands",2016,94,91,3
+"Netherlands",2015,95,92,3
+"Netherlands",2014,96,93,3
+"Netherlands",2013,96,92,4
+"Netherlands",2012,96,93,3
+"Netherlands",2011,96,93,3
+"Netherlands",2010,96,92,4
+"Netherlands",2009,96,93,3
+"Netherlands",2008,96,93,3
+"Netherlands",2007,96,92,4
+"Netherlands",2006,96,92,4
+"Netherlands",2005,95,93,2
+"Netherlands",2004,96,98,-2
+"Netherlands",2003,96,98,-2
+"Netherlands",2002,95,96,-1
+"Netherlands",2001,95,0,0
+"Netherlands",2000,96,0,0
+"New Zealand",2021,91,82,9
+"New Zealand",2020,91,91,0
+"New Zealand",2019,92,90,2
+"New Zealand",2018,92,90,2
+"New Zealand",2017,93,90,3
+"New Zealand",2016,92,89,3
+"New Zealand",2015,93,87,6
+"New Zealand",2014,93,86,7
+"New Zealand",2013,92,86,6
+"New Zealand",2012,92,85,7
+"New Zealand",2011,93,86,7
+"New Zealand",2010,91,0,0
+"New Zealand",2009,89,0,0
+"New Zealand",2008,86,0,0
+"New Zealand",2007,79,0,0
+"New Zealand",2006,82,0,0
+"New Zealand",2005,82,0,0
+"New Zealand",2004,83,0,0
+"New Zealand",2003,84,0,0
+"New Zealand",2002,84,0,0
+"New Zealand",2001,85,0,0
+"New Zealand",2000,85,0,0
+"Nicaragua",2021,83,83,0
+"Nicaragua",2020,97,98,-1
+"Nicaragua",2019,99,99,0
+"Nicaragua",2018,99,95,4
+"Nicaragua",2017,99,84,15
+"Nicaragua",2016,99,0,0
+"Nicaragua",2015,99,0,0
+"Nicaragua",2014,99,0,0
+"Nicaragua",2013,99,0,0
+"Nicaragua",2012,99,0,0
+"Nicaragua",2011,99,0,0
+"Nicaragua",2010,99,0,0
+"Nicaragua",2009,99,0,0
+"Nicaragua",2008,99,0,0
+"Nicaragua",2007,99,0,0
+"Nicaragua",2006,99,0,0
+"Nicaragua",2005,96,0,0
+"Nicaragua",2004,84,0,0
+"Nicaragua",2003,93,0,0
+"Nicaragua",2002,98,0,0
+"Nicaragua",2001,99,0,0
+"Nicaragua",2000,86,0,0
+"Niger",2021,80,66,14
+"Niger",2020,79,60,19
+"Niger",2019,79,58,21
+"Niger",2018,77,48,29
+"Niger",2017,82,46,36
+"Niger",2016,76,31,45
+"Niger",2015,85,16,69
+"Niger",2014,80,3,77
+"Niger",2013,80,0,0
+"Niger",2012,75,0,0
+"Niger",2011,69,0,0
+"Niger",2010,67,0,0
+"Niger",2009,69,0,0
+"Niger",2008,66,0,0
+"Niger",2007,60,0,0
+"Niger",2006,53,0,0
+"Niger",2005,47,0,0
+"Niger",2004,45,0,0
+"Niger",2003,43,0,0
+"Niger",2002,41,0,0
+"Niger",2001,39,0,0
+"Niger",2000,37,0,0
+"Nigeria",2021,59,36,23
+"Nigeria",2020,59,36,23
+"Nigeria",2019,57,9,48
+"Nigeria",2018,56,0,0
+"Nigeria",2017,54,0,0
+"Nigeria",2016,47,0,0
+"Nigeria",2015,42,0,0
+"Nigeria",2014,44,0,0
+"Nigeria",2013,43,0,0
+"Nigeria",2012,42,0,0
+"Nigeria",2011,49,0,0
+"Nigeria",2010,56,0,0
+"Nigeria",2009,64,0,0
+"Nigeria",2008,53,0,0
+"Nigeria",2007,41,0,0
+"Nigeria",2006,44,0,0
+"Nigeria",2005,41,0,0
+"Nigeria",2004,37,0,0
+"Nigeria",2003,34,0,0
+"Nigeria",2002,30,0,0
+"Nigeria",2001,32,0,0
+"Nigeria",2000,33,0,0
+"Niue",2021,99,99,0
+"Niue",2020,99,99,0
+"Niue",2019,99,99,0
+"Niue",2018,99,99,0
+"Niue",2017,99,99,0
+"Niue",2016,99,99,0
+"Niue",2015,99,99,0
+"Niue",2014,99,99,0
+"Niue",2013,99,99,0
+"Niue",2012,99,98,1
+"Niue",2011,99,98,1
+"Niue",2010,99,99,0
+"Niue",2009,99,99,0
+"Niue",2008,99,99,0
+"Niue",2007,99,99,0
+"Niue",2006,99,99,0
+"Niue",2005,99,70,29
+"Niue",2004,99,99,0
+"Niue",2003,86,86,0
+"Niue",2002,99,90,9
+"Niue",2001,99,99,0
+"Niue",2000,99,99,0
+"Norway",2021,97,95,2
+"Norway",2020,97,95,2
+"Norway",2019,97,95,2
+"Norway",2018,96,93,3
+"Norway",2017,96,91,5
+"Norway",2016,96,91,5
+"Norway",2015,95,91,4
+"Norway",2014,94,92,2
+"Norway",2013,93,91,2
+"Norway",2012,94,91,3
+"Norway",2011,93,94,-1
+"Norway",2010,93,97,-4
+"Norway",2009,93,96,-3
+"Norway",2008,93,95,-2
+"Norway",2007,92,93,-1
+"Norway",2006,92,91,1
+"Norway",2005,90,91,-1
+"Norway",2004,89,90,-1
+"Norway",2003,86,89,-3
+"Norway",2002,87,90,-3
+"Norway",2001,90,90,0
+"Norway",2000,88,90,-2
+"occupied Palestinian territory, including east Jerusalem",2021,98,99,-1
+"occupied Palestinian territory, including east Jerusalem",2020,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2019,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2018,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2017,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2016,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2015,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2014,99,99,0
+"occupied Palestinian territory, including east Jerusalem",2013,99,98,1
+"occupied Palestinian territory, including east Jerusalem",2012,98,97,1
+"occupied Palestinian territory, including east Jerusalem",2011,99,95,4
+"occupied Palestinian territory, including east Jerusalem",2010,98,94,4
+"occupied Palestinian territory, including east Jerusalem",2009,97,97,0
+"occupied Palestinian territory, including east Jerusalem",2008,96,99,-3
+"occupied Palestinian territory, including east Jerusalem",2007,98,87,11
+"occupied Palestinian territory, including east Jerusalem",2006,99,92,7
+"occupied Palestinian territory, including east Jerusalem",2005,98,97,1
+"occupied Palestinian territory, including east Jerusalem",2004,96,94,2
+"occupied Palestinian territory, including east Jerusalem",2003,99,94,5
+"occupied Palestinian territory, including east Jerusalem",2002,94,93,1
+"occupied Palestinian territory, including east Jerusalem",2001,98,94,4
+"occupied Palestinian territory, including east Jerusalem",2000,93,95,-2
+"Oman",2021,99,99,0
+"Oman",2020,99,99,0
+"Oman",2019,99,99,0
+"Oman",2018,99,99,0
+"Oman",2017,99,99,0
+"Oman",2016,99,99,0
+"Oman",2015,99,98,1
+"Oman",2014,99,99,0
+"Oman",2013,99,99,0
+"Oman",2012,99,99,0
+"Oman",2011,99,99,0
+"Oman",2010,99,99,0
+"Oman",2009,99,99,0
+"Oman",2008,98,98,0
+"Oman",2007,97,95,2
+"Oman",2006,96,97,-1
+"Oman",2005,98,97,1
+"Oman",2004,98,98,0
+"Oman",2003,98,98,0
+"Oman",2002,99,98,1
+"Oman",2001,99,99,0
+"Oman",2000,99,99,0
+"Pakistan",2021,81,79,2
+"Pakistan",2020,83,77,6
+"Pakistan",2019,81,74,7
+"Pakistan",2018,79,67,12
+"Pakistan",2017,76,67,9
+"Pakistan",2016,75,67,8
+"Pakistan",2015,75,54,21
+"Pakistan",2014,71,48,23
+"Pakistan",2013,68,43,25
+"Pakistan",2012,63,42,21
+"Pakistan",2011,59,38,21
+"Pakistan",2010,57,34,23
+"Pakistan",2009,56,30,26
+"Pakistan",2008,56,0,0
+"Pakistan",2007,57,0,0
+"Pakistan",2006,59,0,0
+"Pakistan",2005,61,0,0
+"Pakistan",2004,63,0,0
+"Pakistan",2003,62,0,0
+"Pakistan",2002,60,0,0
+"Pakistan",2001,59,0,0
+"Pakistan",2000,57,0,0
+"Palau",2021,93,84,9
+"Palau",2020,93,83,10
+"Palau",2019,97,88,9
+"Palau",2018,90,75,15
+"Palau",2017,93,77,16
+"Palau",2016,96,95,1
+"Palau",2015,95,82,13
+"Palau",2014,83,81,2
+"Palau",2013,99,98,1
+"Palau",2012,91,86,5
+"Palau",2011,85,83,2
+"Palau",2010,39,39,0
+"Palau",2009,75,79,-4
+"Palau",2008,97,77,20
+"Palau",2007,91,83,8
+"Palau",2006,98,98,0
+"Palau",2005,98,95,3
+"Palau",2004,99,98,1
+"Palau",2003,99,94,5
+"Palau",2002,99,90,9
+"Palau",2001,91,83,8
+"Palau",2000,83,75,8
+"Panama",2021,80,97,-17
+"Panama",2020,80,97,-17
+"Panama",2019,97,97,0
+"Panama",2018,98,99,-1
+"Panama",2017,98,93,5
+"Panama",2016,95,93,2
+"Panama",2015,93,92,1
+"Panama",2014,90,90,0
+"Panama",2013,92,68,24
+"Panama",2012,98,72,26
+"Panama",2011,97,81,16
+"Panama",2010,97,73,24
+"Panama",2009,96,76,20
+"Panama",2008,96,79,17
+"Panama",2007,95,83,12
+"Panama",2006,95,86,9
+"Panama",2005,99,89,10
+"Panama",2004,97,89,8
+"Panama",2003,95,89,6
+"Panama",2002,95,88,7
+"Panama",2001,95,88,7
+"Panama",2000,97,88,9
+"Papua New Guinea",2021,38,20,18
+"Papua New Guinea",2020,47,27,20
+"Papua New Guinea",2019,37,20,17
+"Papua New Guinea",2018,37,0,0
+"Papua New Guinea",2017,38,0,0
+"Papua New Guinea",2016,46,0,0
+"Papua New Guinea",2015,57,0,0
+"Papua New Guinea",2014,65,0,0
+"Papua New Guinea",2013,72,0,0
+"Papua New Guinea",2012,71,0,0
+"Papua New Guinea",2011,66,0,0
+"Papua New Guinea",2010,63,0,0
+"Papua New Guinea",2009,65,0,0
+"Papua New Guinea",2008,66,0,0
+"Papua New Guinea",2007,72,0,0
+"Papua New Guinea",2006,82,0,0
+"Papua New Guinea",2005,82,0,0
+"Papua New Guinea",2004,77,0,0
+"Papua New Guinea",2003,77,0,0
+"Papua New Guinea",2002,73,0,0
+"Papua New Guinea",2001,65,0,0
+"Papua New Guinea",2000,69,0,0
+"Paraguay",2021,68,67,1
+"Paraguay",2020,80,72,8
+"Paraguay",2019,87,83,4
+"Paraguay",2018,93,83,10
+"Paraguay",2017,92,82,10
+"Paraguay",2016,85,87,-2
+"Paraguay",2015,78,72,6
+"Paraguay",2014,84,76,8
+"Paraguay",2013,88,76,12
+"Paraguay",2012,88,75,13
+"Paraguay",2011,91,78,13
+"Paraguay",2010,93,77,16
+"Paraguay",2009,91,77,14
+"Paraguay",2008,91,84,7
+"Paraguay",2007,91,74,17
+"Paraguay",2006,91,61,30
+"Paraguay",2005,91,31,60
+"Paraguay",2004,91,0,0
+"Paraguay",2003,91,0,0
+"Paraguay",2002,86,0,0
+"Paraguay",2001,90,0,0
+"Paraguay",2000,92,0,0
+"Peru",2021,78,60,18
+"Peru",2020,77,52,25
+"Peru",2019,85,66,19
+"Peru",2018,85,66,19
+"Peru",2017,83,66,17
+"Peru",2016,88,66,22
+"Peru",2015,92,63,29
+"Peru",2014,89,44,45
+"Peru",2013,85,54,31
+"Peru",2012,94,63,31
+"Peru",2011,96,70,26
+"Peru",2010,94,56,38
+"Peru",2009,91,42,49
+"Peru",2008,92,17,75
+"Peru",2007,92,9,83
+"Peru",2006,93,0,0
+"Peru",2005,77,0,0
+"Peru",2004,85,0,0
+"Peru",2003,95,0,0
+"Peru",2002,95,0,0
+"Peru",2001,97,0,0
+"Peru",2000,97,0,0
+"Philippines",2021,57,55,2
+"Philippines",2020,72,68,4
+"Philippines",2019,75,69,6
+"Philippines",2018,77,67,10
+"Philippines",2017,78,64,14
+"Philippines",2016,80,62,18
+"Philippines",2015,80,57,23
+"Philippines",2014,81,54,27
+"Philippines",2013,83,54,29
+"Philippines",2012,84,42,42
+"Philippines",2011,86,36,50
+"Philippines",2010,87,10,77
+"Philippines",2009,89,19,70
+"Philippines",2008,90,0,0
+"Philippines",2007,92,0,0
+"Philippines",2006,92,0,0
+"Philippines",2005,92,0,0
+"Philippines",2004,92,0,0
+"Philippines",2003,87,0,0
+"Philippines",2002,82,0,0
+"Philippines",2001,81,0,0
+"Philippines",2000,78,0,0
+"Poland",2021,80,95,-15
+"Poland",2020,80,95,-15
+"Poland",2019,93,92,1
+"Poland",2018,93,92,1
+"Poland",2017,94,93,1
+"Poland",2016,96,93,3
+"Poland",2015,96,94,2
+"Poland",2014,97,95,2
+"Poland",2013,98,93,5
+"Poland",2012,98,95,3
+"Poland",2011,98,95,3
+"Poland",2010,98,94,4
+"Poland",2009,98,95,3
+"Poland",2008,98,97,1
+"Poland",2007,98,98,0
+"Poland",2006,99,99,0
+"Poland",2005,98,90,8
+"Poland",2004,97,96,1
+"Poland",2003,97,97,0
+"Poland",2002,98,97,1
+"Poland",2001,97,96,1
+"Poland",2000,97,96,1
+"Portugal",2021,98,95,3
+"Portugal",2020,99,95,4
+"Portugal",2019,99,96,3
+"Portugal",2018,99,96,3
+"Portugal",2017,98,95,3
+"Portugal",2016,98,95,3
+"Portugal",2015,98,95,3
+"Portugal",2014,98,96,2
+"Portugal",2013,98,96,2
+"Portugal",2012,97,96,1
+"Portugal",2011,97,96,1
+"Portugal",2010,96,95,1
+"Portugal",2009,95,95,0
+"Portugal",2008,97,95,2
+"Portugal",2007,95,95,0
+"Portugal",2006,97,95,2
+"Portugal",2005,93,87,6
+"Portugal",2004,95,79,16
+"Portugal",2003,96,72,24
+"Portugal",2002,93,64,29
+"Portugal",2001,90,56,34
+"Portugal",2000,87,48,39
+"Qatar",2021,99,99,0
+"Qatar",2020,90,88,2
+"Qatar",2019,99,98,1
+"Qatar",2018,99,95,4
+"Qatar",2017,99,93,6
+"Qatar",2016,99,92,7
+"Qatar",2015,99,91,8
+"Qatar",2014,99,95,4
+"Qatar",2013,97,99,-2
+"Qatar",2012,97,99,-2
+"Qatar",2011,98,99,-1
+"Qatar",2010,99,98,1
+"Qatar",2009,99,99,0
+"Qatar",2008,96,95,1
+"Qatar",2007,92,91,1
+"Qatar",2006,99,87,12
+"Qatar",2005,99,98,1
+"Qatar",2004,99,95,4
+"Qatar",2003,93,91,2
+"Qatar",2002,99,91,8
+"Qatar",2001,92,0,0
+"Qatar",2000,91,0,0
+"Republic of Korea",2021,98,96,2
+"Republic of Korea",2020,98,96,2
+"Republic of Korea",2019,98,96,2
+"Republic of Korea",2018,98,97,1
+"Republic of Korea",2017,97,97,0
+"Republic of Korea",2016,98,97,1
+"Republic of Korea",2015,98,97,1
+"Republic of Korea",2014,99,96,3
+"Republic of Korea",2013,99,95,4
+"Republic of Korea",2012,99,97,2
+"Republic of Korea",2011,99,98,1
+"Republic of Korea",2010,98,98,0
+"Republic of Korea",2009,93,99,-6
+"Republic of Korea",2008,92,99,-7
+"Republic of Korea",2007,92,99,-7
+"Republic of Korea",2006,99,99,0
+"Republic of Korea",2005,99,99,0
+"Republic of Korea",2004,99,99,0
+"Republic of Korea",2003,96,95,1
+"Republic of Korea",2002,97,95,2
+"Republic of Korea",2001,96,67,29
+"Republic of Korea",2000,95,39,56
+"Republic of Moldova",2021,83,92,-9
+"Republic of Moldova",2020,84,93,-9
+"Republic of Moldova",2019,97,95,2
+"Republic of Moldova",2018,93,96,-3
+"Republic of Moldova",2017,93,92,1
+"Republic of Moldova",2016,88,95,-7
+"Republic of Moldova",2015,89,90,-1
+"Republic of Moldova",2014,90,93,-3
+"Republic of Moldova",2013,91,94,-3
+"Republic of Moldova",2012,91,95,-4
+"Republic of Moldova",2011,91,96,-5
+"Republic of Moldova",2010,97,98,-1
+"Republic of Moldova",2009,90,98,-8
+"Republic of Moldova",2008,95,97,-2
+"Republic of Moldova",2007,96,95,1
+"Republic of Moldova",2006,96,99,-3
+"Republic of Moldova",2005,97,98,-1
+"Republic of Moldova",2004,96,98,-2
+"Republic of Moldova",2003,96,96,0
+"Republic of Moldova",2002,94,69,25
+"Republic of Moldova",2001,94,0,0
+"Republic of Moldova",2000,89,0,0
+"North Macedonia",2021,70,80,-10
+"North Macedonia",2020,63,68,-5
+"North Macedonia",2019,75,94,-19
+"North Macedonia",2018,75,94,-19
+"North Macedonia",2017,83,97,-14
+"North Macedonia",2016,82,93,-11
+"North Macedonia",2015,89,93,-4
+"North Macedonia",2014,93,96,-3
+"North Macedonia",2013,96,96,0
+"North Macedonia",2012,96,96,0
+"North Macedonia",2011,97,98,-1
+"North Macedonia",2010,98,99,-1
+"North Macedonia",2009,96,97,-1
+"North Macedonia",2008,98,95,3
+"North Macedonia",2007,96,95,1
+"North Macedonia",2006,94,96,-2
+"North Macedonia",2005,96,95,1
+"North Macedonia",2004,96,95,1
+"North Macedonia",2003,96,97,-1
+"North Macedonia",2002,98,95,3
+"North Macedonia",2001,92,94,-2
+"North Macedonia",2000,97,95,2
+"Romania",2021,86,75,11
+"Romania",2020,87,75,12
+"Romania",2019,90,76,14
+"Romania",2018,90,81,9
+"Romania",2017,86,75,11
+"Romania",2016,86,76,10
+"Romania",2015,86,80,6
+"Romania",2014,89,84,5
+"Romania",2013,92,88,4
+"Romania",2012,94,90,4
+"Romania",2011,93,91,2
+"Romania",2010,95,93,2
+"Romania",2009,96,94,2
+"Romania",2008,96,95,1
+"Romania",2007,97,96,1
+"Romania",2006,95,96,-1
+"Romania",2005,97,96,1
+"Romania",2004,97,96,1
+"Romania",2003,97,97,0
+"Romania",2002,98,97,1
+"Romania",2001,98,97,1
+"Romania",2000,98,96,2
+"Russian Federation",2021,97,96,1
+"Russian Federation",2020,97,96,1
+"Russian Federation",2019,98,97,1
+"Russian Federation",2018,98,97,1
+"Russian Federation",2017,98,97,1
+"Russian Federation",2016,98,97,1
+"Russian Federation",2015,98,97,1
+"Russian Federation",2014,98,97,1
+"Russian Federation",2013,98,97,1
+"Russian Federation",2012,98,97,1
+"Russian Federation",2011,98,97,1
+"Russian Federation",2010,98,98,0
+"Russian Federation",2009,98,97,1
+"Russian Federation",2008,99,97,2
+"Russian Federation",2007,99,97,2
+"Russian Federation",2006,99,97,2
+"Russian Federation",2005,99,97,2
+"Russian Federation",2004,98,97,1
+"Russian Federation",2003,98,96,2
+"Russian Federation",2002,98,93,5
+"Russian Federation",2001,97,88,9
+"Russian Federation",2000,97,86,11
+"Rwanda",2021,87,85,2
+"Rwanda",2020,94,91,3
+"Rwanda",2019,96,92,4
+"Rwanda",2018,99,96,3
+"Rwanda",2017,97,95,2
+"Rwanda",2016,95,90,5
+"Rwanda",2015,96,87,9
+"Rwanda",2014,97,0,0
+"Rwanda",2013,95,0,0
+"Rwanda",2012,97,0,0
+"Rwanda",2011,95,0,0
+"Rwanda",2010,95,0,0
+"Rwanda",2009,95,0,0
+"Rwanda",2008,92,0,0
+"Rwanda",2007,94,0,0
+"Rwanda",2006,95,0,0
+"Rwanda",2005,89,0,0
+"Rwanda",2004,84,0,0
+"Rwanda",2003,90,0,0
+"Rwanda",2002,69,0,0
+"Rwanda",2001,69,0,0
+"Rwanda",2000,74,0,0
+"Saint Kitts and Nevis",2021,96,94,2
+"Saint Kitts and Nevis",2020,95,99,-4
+"Saint Kitts and Nevis",2019,97,98,-1
+"Saint Kitts and Nevis",2018,96,96,0
+"Saint Kitts and Nevis",2017,93,95,-2
+"Saint Kitts and Nevis",2016,98,96,2
+"Saint Kitts and Nevis",2015,95,90,5
+"Saint Kitts and Nevis",2014,93,90,3
+"Saint Kitts and Nevis",2013,99,94,5
+"Saint Kitts and Nevis",2012,95,90,5
+"Saint Kitts and Nevis",2011,99,99,0
+"Saint Kitts and Nevis",2010,99,99,0
+"Saint Kitts and Nevis",2009,99,99,0
+"Saint Kitts and Nevis",2008,99,94,5
+"Saint Kitts and Nevis",2007,99,95,4
+"Saint Kitts and Nevis",2006,99,96,3
+"Saint Kitts and Nevis",2005,99,97,2
+"Saint Kitts and Nevis",2004,98,98,0
+"Saint Kitts and Nevis",2003,98,98,0
+"Saint Kitts and Nevis",2002,99,99,0
+"Saint Kitts and Nevis",2001,90,99,-9
+"Saint Kitts and Nevis",2000,99,99,0
+"Saint Lucia",2021,77,66,11
+"Saint Lucia",2020,89,71,18
+"Saint Lucia",2019,96,75,21
+"Saint Lucia",2018,86,68,18
+"Saint Lucia",2017,87,73,14
+"Saint Lucia",2016,99,88,11
+"Saint Lucia",2015,97,95,2
+"Saint Lucia",2014,99,79,20
+"Saint Lucia",2013,99,62,37
+"Saint Lucia",2012,99,80,19
+"Saint Lucia",2011,91,72,19
+"Saint Lucia",2010,95,74,21
+"Saint Lucia",2009,99,63,36
+"Saint Lucia",2008,99,22,77
+"Saint Lucia",2007,94,33,61
+"Saint Lucia",2006,94,45,49
+"Saint Lucia",2005,94,56,38
+"Saint Lucia",2004,95,67,28
+"Saint Lucia",2003,90,69,21
+"Saint Lucia",2002,98,71,27
+"Saint Lucia",2001,89,73,16
+"Saint Lucia",2000,88,89,-1
+"Saint Vincent and the Grenadines",2021,99,99,0
+"Saint Vincent and the Grenadines",2020,99,99,0
+"Saint Vincent and the Grenadines",2019,99,99,0
+"Saint Vincent and the Grenadines",2018,99,99,0
+"Saint Vincent and the Grenadines",2017,99,99,0
+"Saint Vincent and the Grenadines",2016,99,99,0
+"Saint Vincent and the Grenadines",2015,99,99,0
+"Saint Vincent and the Grenadines",2014,99,98,1
+"Saint Vincent and the Grenadines",2013,99,96,3
+"Saint Vincent and the Grenadines",2012,94,92,2
+"Saint Vincent and the Grenadines",2011,97,91,6
+"Saint Vincent and the Grenadines",2010,99,89,10
+"Saint Vincent and the Grenadines",2009,99,94,5
+"Saint Vincent and the Grenadines",2008,99,94,5
+"Saint Vincent and the Grenadines",2007,99,83,16
+"Saint Vincent and the Grenadines",2006,99,88,11
+"Saint Vincent and the Grenadines",2005,97,93,4
+"Saint Vincent and the Grenadines",2004,99,73,26
+"Saint Vincent and the Grenadines",2003,94,86,8
+"Saint Vincent and the Grenadines",2002,99,99,0
+"Saint Vincent and the Grenadines",2001,98,99,-1
+"Saint Vincent and the Grenadines",2000,96,0,0
+"Samoa",2021,62,50,12
+"Samoa",2020,66,59,7
+"Samoa",2019,96,59,37
+"Samoa",2018,40,28,12
+"Samoa",2017,67,54,13
+"Samoa",2016,75,54,21
+"Samoa",2015,75,55,20
+"Samoa",2014,85,68,17
+"Samoa",2013,92,74,18
+"Samoa",2012,76,52,24
+"Samoa",2011,59,50,9
+"Samoa",2010,56,30,26
+"Samoa",2009,45,14,31
+"Samoa",2008,44,46,-2
+"Samoa",2007,63,36,27
+"Samoa",2006,54,6,48
+"Samoa",2005,57,26,31
+"Samoa",2004,25,45,-20
+"Samoa",2003,62,65,-3
+"Samoa",2002,99,84,15
+"Samoa",2001,92,0,0
+"Samoa",2000,93,0,0
+"San Marino",2021,89,81,8
+"San Marino",2020,90,79,11
+"San Marino",2019,86,79,7
+"San Marino",2018,89,84,5
+"San Marino",2017,86,78,8
+"San Marino",2016,82,81,1
+"San Marino",2015,84,86,-2
+"San Marino",2014,81,86,-5
+"San Marino",2013,82,85,-3
+"San Marino",2012,84,89,-5
+"San Marino",2011,90,92,-2
+"San Marino",2010,88,90,-2
+"San Marino",2009,88,92,-4
+"San Marino",2008,86,92,-6
+"San Marino",2007,90,94,-4
+"San Marino",2006,90,94,-4
+"San Marino",2005,94,94,0
+"San Marino",2004,94,94,0
+"San Marino",2003,94,94,0
+"San Marino",2002,96,0,0
+"San Marino",2001,97,0,0
+"San Marino",2000,99,0,0
+"Sao Tome and Principe",2021,77,69,8
+"Sao Tome and Principe",2020,86,75,11
+"Sao Tome and Principe",2019,95,81,14
+"Sao Tome and Principe",2018,95,76,19
+"Sao Tome and Principe",2017,90,76,14
+"Sao Tome and Principe",2016,93,76,17
+"Sao Tome and Principe",2015,93,76,17
+"Sao Tome and Principe",2014,92,71,21
+"Sao Tome and Principe",2013,91,0,0
+"Sao Tome and Principe",2012,92,0,0
+"Sao Tome and Principe",2011,91,0,0
+"Sao Tome and Principe",2010,92,0,0
+"Sao Tome and Principe",2009,90,0,0
+"Sao Tome and Principe",2008,93,0,0
+"Sao Tome and Principe",2007,86,0,0
+"Sao Tome and Principe",2006,85,0,0
+"Sao Tome and Principe",2005,88,0,0
+"Sao Tome and Principe",2004,91,0,0
+"Sao Tome and Principe",2003,87,0,0
+"Sao Tome and Principe",2002,85,0,0
+"Sao Tome and Principe",2001,75,0,0
+"Sao Tome and Principe",2000,69,0,0
+"Saudi Arabia",2021,98,97,1
+"Saudi Arabia",2020,96,96,0
+"Saudi Arabia",2019,95,96,-1
+"Saudi Arabia",2018,98,97,1
+"Saudi Arabia",2017,96,96,0
+"Saudi Arabia",2016,98,96,2
+"Saudi Arabia",2015,98,96,2
+"Saudi Arabia",2014,98,98,0
+"Saudi Arabia",2013,98,99,-1
+"Saudi Arabia",2012,98,98,0
+"Saudi Arabia",2011,98,97,1
+"Saudi Arabia",2010,98,98,0
+"Saudi Arabia",2009,98,98,0
+"Saudi Arabia",2008,97,98,-1
+"Saudi Arabia",2007,96,98,-2
+"Saudi Arabia",2006,95,97,-2
+"Saudi Arabia",2005,97,97,0
+"Saudi Arabia",2004,97,97,0
+"Saudi Arabia",2003,96,97,-1
+"Saudi Arabia",2002,97,96,1
+"Saudi Arabia",2001,94,96,-2
+"Saudi Arabia",2000,94,0,0
+"Senegal",2021,87,75,12
+"Senegal",2020,88,69,19
+"Senegal",2019,89,68,21
+"Senegal",2018,86,62,24
+"Senegal",2017,90,59,31
+"Senegal",2016,93,57,36
+"Senegal",2015,80,54,26
+"Senegal",2014,80,13,67
+"Senegal",2013,84,0,0
+"Senegal",2012,83,0,0
+"Senegal",2011,84,0,0
+"Senegal",2010,81,0,0
+"Senegal",2009,79,0,0
+"Senegal",2008,77,0,0
+"Senegal",2007,84,0,0
+"Senegal",2006,80,0,0
+"Senegal",2005,74,0,0
+"Senegal",2004,57,0,0
+"Senegal",2003,60,0,0
+"Senegal",2002,54,0,0
+"Senegal",2001,48,0,0
+"Senegal",2000,48,0,0
+"Serbia",2021,78,84,-6
+"Serbia",2020,78,84,-6
+"Serbia",2019,87,91,-4
+"Serbia",2018,92,90,2
+"Serbia",2017,86,91,-5
+"Serbia",2016,82,90,-8
+"Serbia",2015,86,86,0
+"Serbia",2014,86,91,-5
+"Serbia",2013,92,82,10
+"Serbia",2012,87,90,-3
+"Serbia",2011,93,90,3
+"Serbia",2010,95,91,4
+"Serbia",2009,95,87,8
+"Serbia",2008,92,97,-5
+"Serbia",2007,95,96,-1
+"Serbia",2006,88,90,-2
+"Serbia",2005,96,98,-2
+"Serbia",2004,89,96,-7
+"Serbia",2003,87,96,-9
+"Serbia",2002,92,75,17
+"Serbia",2001,90,74,16
+"Serbia",2000,89,78,11
+"Seychelles",2021,94,86,8
+"Seychelles",2020,97,99,-2
+"Seychelles",2019,99,99,0
+"Seychelles",2018,96,97,-1
+"Seychelles",2017,99,99,0
+"Seychelles",2016,97,99,-2
+"Seychelles",2015,98,98,0
+"Seychelles",2014,99,98,1
+"Seychelles",2013,97,97,0
+"Seychelles",2012,98,99,-1
+"Seychelles",2011,99,99,0
+"Seychelles",2010,99,98,1
+"Seychelles",2009,97,99,-2
+"Seychelles",2008,99,98,1
+"Seychelles",2007,99,99,0
+"Seychelles",2006,99,99,0
+"Seychelles",2005,99,99,0
+"Seychelles",2004,99,99,0
+"Seychelles",2003,99,99,0
+"Seychelles",2002,98,99,-1
+"Seychelles",2001,95,98,-3
+"Seychelles",2000,97,0,0
+"Sierra Leone",2021,87,67,20
+"Sierra Leone",2020,87,67,20
+"Sierra Leone",2019,93,72,21
+"Sierra Leone",2018,87,64,23
+"Sierra Leone",2017,80,55,25
+"Sierra Leone",2016,85,50,35
+"Sierra Leone",2015,78,60,18
+"Sierra Leone",2014,80,0,0
+"Sierra Leone",2013,85,0,0
+"Sierra Leone",2012,86,0,0
+"Sierra Leone",2011,84,0,0
+"Sierra Leone",2010,82,0,0
+"Sierra Leone",2009,80,0,0
+"Sierra Leone",2008,73,0,0
+"Sierra Leone",2007,60,0,0
+"Sierra Leone",2006,65,0,0
+"Sierra Leone",2005,71,0,0
+"Sierra Leone",2004,76,0,0
+"Sierra Leone",2003,73,0,0
+"Sierra Leone",2002,62,0,0
+"Sierra Leone",2001,50,0,0
+"Sierra Leone",2000,37,0,0
+"Singapore",2021,95,84,11
+"Singapore",2020,95,84,11
+"Singapore",2019,95,84,11
+"Singapore",2018,95,84,11
+"Singapore",2017,95,90,5
+"Singapore",2016,95,88,7
+"Singapore",2015,95,90,5
+"Singapore",2014,95,90,5
+"Singapore",2013,95,90,5
+"Singapore",2012,95,95,0
+"Singapore",2011,95,96,-1
+"Singapore",2010,95,96,-1
+"Singapore",2009,95,95,0
+"Singapore",2008,95,96,-1
+"Singapore",2007,95,96,-1
+"Singapore",2006,95,96,-1
+"Singapore",2005,96,95,1
+"Singapore",2004,95,96,-1
+"Singapore",2003,93,96,-3
+"Singapore",2002,94,96,-2
+"Singapore",2001,95,96,-1
+"Singapore",2000,96,98,-2
+"Slovakia",2021,95,96,-1
+"Slovakia",2020,96,98,-2
+"Slovakia",2019,96,98,-2
+"Slovakia",2018,96,97,-1
+"Slovakia",2017,96,97,-1
+"Slovakia",2016,95,97,-2
+"Slovakia",2015,95,98,-3
+"Slovakia",2014,97,98,-1
+"Slovakia",2013,98,99,-1
+"Slovakia",2012,99,99,0
+"Slovakia",2011,98,99,-1
+"Slovakia",2010,98,99,-1
+"Slovakia",2009,99,99,0
+"Slovakia",2008,99,99,0
+"Slovakia",2007,99,98,1
+"Slovakia",2006,98,99,-1
+"Slovakia",2005,98,98,0
+"Slovakia",2004,99,98,1
+"Slovakia",2003,99,99,0
+"Slovakia",2002,99,99,0
+"Slovakia",2001,99,99,0
+"Slovakia",2000,98,99,-1
+"Slovenia",2021,95,91,4
+"Slovenia",2020,94,91,3
+"Slovenia",2019,94,94,0
+"Slovenia",2018,93,94,-1
+"Slovenia",2017,93,94,-1
+"Slovenia",2016,92,93,-1
+"Slovenia",2015,94,96,-2
+"Slovenia",2014,94,94,0
+"Slovenia",2013,94,95,-1
+"Slovenia",2012,95,96,-1
+"Slovenia",2011,96,96,0
+"Slovenia",2010,95,96,-1
+"Slovenia",2009,95,98,-3
+"Slovenia",2008,96,98,-2
+"Slovenia",2007,96,98,-2
+"Slovenia",2006,96,99,-3
+"Slovenia",2005,94,99,-5
+"Slovenia",2004,94,99,-5
+"Slovenia",2003,94,98,-4
+"Slovenia",2002,93,98,-5
+"Slovenia",2001,94,98,-4
+"Slovenia",2000,95,98,-3
+"Solomon Islands",2021,67,40,27
+"Solomon Islands",2020,81,51,30
+"Solomon Islands",2019,81,54,27
+"Solomon Islands",2018,93,54,39
+"Solomon Islands",2017,84,0,0
+"Solomon Islands",2016,82,0,0
+"Solomon Islands",2015,75,0,0
+"Solomon Islands",2014,76,0,0
+"Solomon Islands",2013,76,0,0
+"Solomon Islands",2012,87,0,0
+"Solomon Islands",2011,77,0,0
+"Solomon Islands",2010,74,0,0
+"Solomon Islands",2009,69,0,0
+"Solomon Islands",2008,71,0,0
+"Solomon Islands",2007,90,0,0
+"Solomon Islands",2006,99,0,0
+"Solomon Islands",2005,87,0,0
+"Solomon Islands",2004,87,0,0
+"Solomon Islands",2003,82,0,0
+"Solomon Islands",2002,78,0,0
+"Solomon Islands",2001,83,0,0
+"Solomon Islands",2000,91,0,0
+"Somalia",2021,46,4,42
+"Somalia",2020,46,0,0
+"Somalia",2019,46,0,0
+"Somalia",2018,46,0,0
+"Somalia",2017,46,0,0
+"Somalia",2016,46,0,0
+"Somalia",2015,46,0,0
+"Somalia",2014,46,0,0
+"Somalia",2013,46,0,0
+"Somalia",2012,46,0,0
+"Somalia",2011,46,0,0
+"Somalia",2010,46,0,0
+"Somalia",2009,43,0,0
+"Somalia",2008,34,0,0
+"Somalia",2007,35,0,0
+"Somalia",2006,35,0,0
+"Somalia",2005,35,0,0
+"Somalia",2004,40,0,0
+"Somalia",2003,40,0,0
+"Somalia",2002,45,0,0
+"Somalia",2001,20,0,0
+"Somalia",2000,24,0,0
+"South Africa",2021,87,82,5
+"South Africa",2020,84,76,8
+"South Africa",2019,83,79,4
+"South Africa",2018,81,75,6
+"South Africa",2017,81,78,3
+"South Africa",2016,84,69,15
+"South Africa",2015,86,59,27
+"South Africa",2014,84,55,29
+"South Africa",2013,78,50,28
+"South Africa",2012,79,53,26
+"South Africa",2011,77,54,23
+"South Africa",2010,72,55,17
+"South Africa",2009,77,63,14
+"South Africa",2008,73,54,19
+"South Africa",2007,68,49,19
+"South Africa",2006,69,53,16
+"South Africa",2005,64,48,16
+"South Africa",2004,63,51,12
+"South Africa",2003,62,52,10
+"South Africa",2002,65,46,19
+"South Africa",2001,69,54,15
+"South Africa",2000,72,62,10
+"South Sudan",2021,49,0,0
+"South Sudan",2020,49,0,0
+"South Sudan",2019,49,0,0
+"South Sudan",2018,49,0,0
+"South Sudan",2017,50,0,0
+"South Sudan",2016,51,0,0
+"South Sudan",2015,53,0,0
+"South Sudan",2014,55,0,0
+"South Sudan",2013,58,0,0
+"South Sudan",2012,60,0,0
+"South Sudan",2011,62,0,0
+"South Sudan",2010,0,0,0
+"South Sudan",2009,0,0,0
+"South Sudan",2008,0,0,0
+"South Sudan",2007,0,0,0
+"South Sudan",2006,0,0,0
+"South Sudan",2005,0,0,0
+"South Sudan",2004,0,0,0
+"South Sudan",2003,0,0,0
+"South Sudan",2002,0,0,0
+"South Sudan",2001,0,0,0
+"South Sudan",2000,0,0,0
+"Spain",2021,95,91,4
+"Spain",2020,96,94,2
+"Spain",2019,98,94,4
+"Spain",2018,98,94,4
+"Spain",2017,98,93,5
+"Spain",2016,97,95,2
+"Spain",2015,96,94,2
+"Spain",2014,96,93,3
+"Spain",2013,95,91,4
+"Spain",2012,97,90,7
+"Spain",2011,97,91,6
+"Spain",2010,95,92,3
+"Spain",2009,98,90,8
+"Spain",2008,98,94,4
+"Spain",2007,97,95,2
+"Spain",2006,97,94,3
+"Spain",2005,97,92,5
+"Spain",2004,97,91,6
+"Spain",2003,98,0,0
+"Spain",2002,97,0,0
+"Spain",2001,96,0,0
+"Spain",2000,94,0,0
+"Sri Lanka",2021,97,97,0
+"Sri Lanka",2020,96,96,0
+"Sri Lanka",2019,99,99,0
+"Sri Lanka",2018,99,99,0
+"Sri Lanka",2017,99,99,0
+"Sri Lanka",2016,99,99,0
+"Sri Lanka",2015,99,99,0
+"Sri Lanka",2014,99,99,0
+"Sri Lanka",2013,99,99,0
+"Sri Lanka",2012,99,99,0
+"Sri Lanka",2011,99,99,0
+"Sri Lanka",2010,99,99,0
+"Sri Lanka",2009,97,97,0
+"Sri Lanka",2008,98,97,1
+"Sri Lanka",2007,98,97,1
+"Sri Lanka",2006,99,98,1
+"Sri Lanka",2005,99,99,0
+"Sri Lanka",2004,96,95,1
+"Sri Lanka",2003,99,90,9
+"Sri Lanka",2002,99,92,7
+"Sri Lanka",2001,99,52,47
+"Sri Lanka",2000,99,0,0
+"Sudan",2021,81,63,18
+"Sudan",2020,86,68,18
+"Sudan",2019,90,74,16
+"Sudan",2018,88,72,16
+"Sudan",2017,90,72,18
+"Sudan",2016,86,69,17
+"Sudan",2015,87,69,18
+"Sudan",2014,86,61,25
+"Sudan",2013,85,57,28
+"Sudan",2012,85,24,61
+"Sudan",2011,87,0,0
+"Sudan",2010,90,0,0
+"Sudan",2009,82,0,0
+"Sudan",2008,79,0,0
+"Sudan",2007,79,0,0
+"Sudan",2006,73,0,0
+"Sudan",2005,69,0,0
+"Sudan",2004,67,0,0
+"Sudan",2003,65,0,0
+"Sudan",2002,58,0,0
+"Sudan",2001,58,0,0
+"Sudan",2000,58,0,0
+"Suriname",2021,58,43,15
+"Suriname",2020,45,24,21
+"Suriname",2019,64,32,32
+"Suriname",2018,77,31,46
+"Suriname",2017,76,32,44
+"Suriname",2016,76,34,42
+"Suriname",2015,76,21,55
+"Suriname",2014,70,15,55
+"Suriname",2013,81,15,66
+"Suriname",2012,64,0,0
+"Suriname",2011,79,0,0
+"Suriname",2010,87,0,0
+"Suriname",2009,88,0,0
+"Suriname",2008,86,0,0
+"Suriname",2007,85,0,0
+"Suriname",2006,83,0,0
+"Suriname",2005,91,0,0
+"Suriname",2004,86,0,0
+"Suriname",2003,69,0,0
+"Suriname",2002,73,0,0
+"Suriname",2001,82,0,0
+"Suriname",2000,84,0,0
+"Sweden",2021,97,91,6
+"Sweden",2020,97,92,5
+"Sweden",2019,97,93,4
+"Sweden",2018,97,94,3
+"Sweden",2017,97,95,2
+"Sweden",2016,97,95,2
+"Sweden",2015,98,95,3
+"Sweden",2014,97,95,2
+"Sweden",2013,97,95,2
+"Sweden",2012,98,95,3
+"Sweden",2011,97,95,2
+"Sweden",2010,97,94,3
+"Sweden",2009,97,95,2
+"Sweden",2008,96,94,2
+"Sweden",2007,96,95,1
+"Sweden",2006,97,95,2
+"Sweden",2005,96,95,1
+"Sweden",2004,96,95,1
+"Sweden",2003,95,95,0
+"Sweden",2002,95,94,1
+"Sweden",2001,94,94,0
+"Sweden",2000,91,94,-3
+"Switzerland",2021,95,94,1
+"Switzerland",2020,97,93,4
+"Switzerland",2019,95,90,5
+"Switzerland",2018,95,90,5
+"Switzerland",2017,95,90,5
+"Switzerland",2016,94,87,7
+"Switzerland",2015,94,87,7
+"Switzerland",2014,94,87,7
+"Switzerland",2013,93,86,7
+"Switzerland",2012,93,86,7
+"Switzerland",2011,93,86,7
+"Switzerland",2010,92,83,9
+"Switzerland",2009,92,83,9
+"Switzerland",2008,92,83,9
+"Switzerland",2007,87,71,16
+"Switzerland",2006,87,71,16
+"Switzerland",2005,87,71,16
+"Switzerland",2004,82,0,0
+"Switzerland",2003,82,0,0
+"Switzerland",2002,82,0,0
+"Switzerland",2001,82,0,0
+"Switzerland",2000,82,0,0
+"Syrian Arab Republic",2021,59,53,6
+"Syrian Arab Republic",2020,59,53,6
+"Syrian Arab Republic",2019,65,54,11
+"Syrian Arab Republic",2018,63,54,9
+"Syrian Arab Republic",2017,67,59,8
+"Syrian Arab Republic",2016,62,52,10
+"Syrian Arab Republic",2015,53,47,6
+"Syrian Arab Republic",2014,54,49,5
+"Syrian Arab Republic",2013,58,51,7
+"Syrian Arab Republic",2012,61,53,8
+"Syrian Arab Republic",2011,80,71,9
+"Syrian Arab Republic",2010,82,82,0
+"Syrian Arab Republic",2009,82,82,0
+"Syrian Arab Republic",2008,81,81,0
+"Syrian Arab Republic",2007,81,81,0
+"Syrian Arab Republic",2006,81,81,0
+"Syrian Arab Republic",2005,81,81,0
+"Syrian Arab Republic",2004,82,82,0
+"Syrian Arab Republic",2003,83,83,0
+"Syrian Arab Republic",2002,84,84,0
+"Syrian Arab Republic",2001,80,83,-3
+"Syrian Arab Republic",2000,84,80,4
+"Tajikistan",2021,97,96,1
+"Tajikistan",2020,98,97,1
+"Tajikistan",2019,98,97,1
+"Tajikistan",2018,98,97,1
+"Tajikistan",2017,98,98,0
+"Tajikistan",2016,97,97,0
+"Tajikistan",2015,97,94,3
+"Tajikistan",2014,98,98,0
+"Tajikistan",2013,92,92,0
+"Tajikistan",2012,94,97,-3
+"Tajikistan",2011,98,96,2
+"Tajikistan",2010,94,95,-1
+"Tajikistan",2009,89,93,-4
+"Tajikistan",2008,86,87,-1
+"Tajikistan",2007,85,90,-5
+"Tajikistan",2006,82,96,-14
+"Tajikistan",2005,85,92,-7
+"Tajikistan",2004,92,98,-6
+"Tajikistan",2003,91,94,-3
+"Tajikistan",2002,89,93,-4
+"Tajikistan",2001,88,72,16
+"Tajikistan",2000,88,59,29
+"Thailand",2021,96,87,9
+"Thailand",2020,96,87,9
+"Thailand",2019,96,87,9
+"Thailand",2018,96,87,9
+"Thailand",2017,99,95,4
+"Thailand",2016,99,95,4
+"Thailand",2015,99,95,4
+"Thailand",2014,99,94,5
+"Thailand",2013,99,94,5
+"Thailand",2012,98,91,7
+"Thailand",2011,98,91,7
+"Thailand",2010,98,91,7
+"Thailand",2009,98,91,7
+"Thailand",2008,98,91,7
+"Thailand",2007,96,94,2
+"Thailand",2006,96,94,2
+"Thailand",2005,96,95,1
+"Thailand",2004,96,95,1
+"Thailand",2003,96,92,4
+"Thailand",2002,94,89,5
+"Thailand",2001,94,86,8
+"Thailand",2000,94,99,-5
+"Timor-Leste",2021,79,78,1
+"Timor-Leste",2020,79,78,1
+"Timor-Leste",2019,85,80,5
+"Timor-Leste",2018,77,54,23
+"Timor-Leste",2017,77,57,20
+"Timor-Leste",2016,73,30,43
+"Timor-Leste",2015,70,0,0
+"Timor-Leste",2014,74,0,0
+"Timor-Leste",2013,70,0,0
+"Timor-Leste",2012,73,0,0
+"Timor-Leste",2011,62,0,0
+"Timor-Leste",2010,66,0,0
+"Timor-Leste",2009,70,0,0
+"Timor-Leste",2008,73,0,0
+"Timor-Leste",2007,63,0,0
+"Timor-Leste",2006,61,0,0
+"Timor-Leste",2005,48,0,0
+"Timor-Leste",2004,55,0,0
+"Timor-Leste",2003,55,0,0
+"Timor-Leste",2002,56,0,0
+"Timor-Leste",2001,0,0,0
+"Timor-Leste",2000,0,0,0
+"Togo",2021,70,50,20
+"Togo",2020,69,46,23
+"Togo",2019,75,53,22
+"Togo",2018,71,0,0
+"Togo",2017,77,0,0
+"Togo",2016,73,0,0
+"Togo",2015,75,0,0
+"Togo",2014,77,0,0
+"Togo",2013,72,0,0
+"Togo",2012,72,0,0
+"Togo",2011,72,0,0
+"Togo",2010,68,0,0
+"Togo",2009,66,0,0
+"Togo",2008,63,0,0
+"Togo",2007,71,0,0
+"Togo",2006,78,0,0
+"Togo",2005,70,0,0
+"Togo",2004,70,0,0
+"Togo",2003,68,0,0
+"Togo",2002,48,0,0
+"Togo",2001,40,0,0
+"Togo",2000,58,0,0
+"Tonga",2021,99,99,0
+"Tonga",2020,99,99,0
+"Tonga",2019,99,99,0
+"Tonga",2018,99,99,0
+"Tonga",2017,99,99,0
+"Tonga",2016,98,99,-1
+"Tonga",2015,99,99,0
+"Tonga",2014,99,92,7
+"Tonga",2013,99,99,0
+"Tonga",2012,95,95,0
+"Tonga",2011,99,99,0
+"Tonga",2010,99,98,1
+"Tonga",2009,99,98,1
+"Tonga",2008,99,98,1
+"Tonga",2007,99,99,0
+"Tonga",2006,99,99,0
+"Tonga",2005,99,98,1
+"Tonga",2004,99,99,0
+"Tonga",2003,99,96,3
+"Tonga",2002,90,0,0
+"Tonga",2001,93,0,0
+"Tonga",2000,95,0,0
+"Trinidad and Tobago",2021,93,88,5
+"Trinidad and Tobago",2020,91,90,1
+"Trinidad and Tobago",2019,99,92,7
+"Trinidad and Tobago",2018,90,92,-2
+"Trinidad and Tobago",2017,93,90,3
+"Trinidad and Tobago",2016,86,65,21
+"Trinidad and Tobago",2015,89,79,10
+"Trinidad and Tobago",2014,96,93,3
+"Trinidad and Tobago",2013,91,86,5
+"Trinidad and Tobago",2012,85,85,0
+"Trinidad and Tobago",2011,92,83,9
+"Trinidad and Tobago",2010,92,82,10
+"Trinidad and Tobago",2009,94,80,14
+"Trinidad and Tobago",2008,91,81,10
+"Trinidad and Tobago",2007,91,87,4
+"Trinidad and Tobago",2006,89,78,11
+"Trinidad and Tobago",2005,93,84,9
+"Trinidad and Tobago",2004,95,78,17
+"Trinidad and Tobago",2003,88,73,15
+"Trinidad and Tobago",2002,87,77,10
+"Trinidad and Tobago",2001,91,80,11
+"Trinidad and Tobago",2000,90,0,0
+"Tunisia",2021,95,98,-3
+"Tunisia",2020,98,96,2
+"Tunisia",2019,98,97,1
+"Tunisia",2018,96,99,-3
+"Tunisia",2017,98,97,1
+"Tunisia",2016,96,97,-1
+"Tunisia",2015,98,98,0
+"Tunisia",2014,98,95,3
+"Tunisia",2013,94,98,-4
+"Tunisia",2012,96,96,0
+"Tunisia",2011,96,96,0
+"Tunisia",2010,97,98,-1
+"Tunisia",2009,98,97,1
+"Tunisia",2008,98,99,-1
+"Tunisia",2007,98,98,0
+"Tunisia",2006,98,98,0
+"Tunisia",2005,96,99,-3
+"Tunisia",2004,95,99,-4
+"Tunisia",2003,90,99,-9
+"Tunisia",2002,94,98,-4
+"Tunisia",2001,92,99,-7
+"Tunisia",2000,95,98,-3
+"Türkiye",2021,96,93,3
+"Türkiye",2020,95,93,2
+"Türkiye",2019,97,88,9
+"Türkiye",2018,96,87,9
+"Türkiye",2017,96,86,10
+"Türkiye",2016,98,85,13
+"Türkiye",2015,97,86,11
+"Türkiye",2014,94,88,6
+"Türkiye",2013,98,98,0
+"Türkiye",2012,96,85,11
+"Türkiye",2011,98,86,12
+"Türkiye",2010,97,91,6
+"Türkiye",2009,97,88,9
+"Türkiye",2008,97,92,5
+"Türkiye",2007,96,94,2
+"Türkiye",2006,98,84,14
+"Türkiye",2005,91,98,-7
+"Türkiye",2004,81,97,-16
+"Türkiye",2003,75,97,-22
+"Türkiye",2002,83,83,0
+"Türkiye",2001,91,91,0
+"Türkiye",2000,87,0,0
+"Turkmenistan",2021,97,98,-1
+"Turkmenistan",2020,98,99,-1
+"Turkmenistan",2019,99,99,0
+"Turkmenistan",2018,99,99,0
+"Turkmenistan",2017,99,99,0
+"Turkmenistan",2016,99,99,0
+"Turkmenistan",2015,99,99,0
+"Turkmenistan",2014,99,99,0
+"Turkmenistan",2013,99,99,0
+"Turkmenistan",2012,99,99,0
+"Turkmenistan",2011,99,99,0
+"Turkmenistan",2010,99,99,0
+"Turkmenistan",2009,99,99,0
+"Turkmenistan",2008,99,99,0
+"Turkmenistan",2007,99,98,1
+"Turkmenistan",2006,99,99,0
+"Turkmenistan",2005,99,98,1
+"Turkmenistan",2004,97,90,7
+"Turkmenistan",2003,97,89,8
+"Turkmenistan",2002,88,87,1
+"Turkmenistan",2001,98,94,4
+"Turkmenistan",2000,96,92,4
+"Tuvalu",2021,93,84,9
+"Tuvalu",2020,93,85,8
+"Tuvalu",2019,96,92,4
+"Tuvalu",2018,88,81,7
+"Tuvalu",2017,95,94,1
+"Tuvalu",2016,96,92,4
+"Tuvalu",2015,94,86,8
+"Tuvalu",2014,94,91,3
+"Tuvalu",2013,96,84,12
+"Tuvalu",2012,98,93,5
+"Tuvalu",2011,98,90,8
+"Tuvalu",2010,85,87,-2
+"Tuvalu",2009,90,84,6
+"Tuvalu",2008,93,82,11
+"Tuvalu",2007,95,74,21
+"Tuvalu",2006,84,83,1
+"Tuvalu",2005,62,86,-24
+"Tuvalu",2004,97,90,7
+"Tuvalu",2003,95,93,2
+"Tuvalu",2002,99,97,2
+"Tuvalu",2001,99,99,0
+"Tuvalu",2000,81,0,0
+"Uganda",2021,90,0,0
+"Uganda",2020,89,0,0
+"Uganda",2019,87,0,0
+"Uganda",2018,86,0,0
+"Uganda",2017,83,0,0
+"Uganda",2016,79,0,0
+"Uganda",2015,79,0,0
+"Uganda",2014,85,0,0
+"Uganda",2013,83,0,0
+"Uganda",2012,80,0,0
+"Uganda",2011,75,0,0
+"Uganda",2010,73,0,0
+"Uganda",2009,77,0,0
+"Uganda",2008,70,0,0
+"Uganda",2007,75,0,0
+"Uganda",2006,75,0,0
+"Uganda",2005,68,0,0
+"Uganda",2004,66,0,0
+"Uganda",2003,64,0,0
+"Uganda",2002,62,0,0
+"Uganda",2001,59,0,0
+"Uganda",2000,57,0,0
+"Ukraine",2021,88,86,2
+"Ukraine",2020,85,82,3
+"Ukraine",2019,93,92,1
+"Ukraine",2018,91,90,1
+"Ukraine",2017,86,84,2
+"Ukraine",2016,42,31,11
+"Ukraine",2015,56,57,-1
+"Ukraine",2014,56,57,-1
+"Ukraine",2013,79,54,25
+"Ukraine",2012,79,54,25
+"Ukraine",2011,67,56,11
+"Ukraine",2010,56,41,15
+"Ukraine",2009,75,68,7
+"Ukraine",2008,94,95,-1
+"Ukraine",2007,97,96,1
+"Ukraine",2006,98,98,0
+"Ukraine",2005,96,96,0
+"Ukraine",2004,99,97,2
+"Ukraine",2003,99,99,0
+"Ukraine",2002,99,98,1
+"Ukraine",2001,99,98,1
+"Ukraine",2000,99,99,0
+"United Arab Emirates",2021,99,96,3
+"United Arab Emirates",2020,99,92,7
+"United Arab Emirates",2019,99,94,5
+"United Arab Emirates",2018,99,95,4
+"United Arab Emirates",2017,99,97,2
+"United Arab Emirates",2016,99,98,1
+"United Arab Emirates",2015,99,99,0
+"United Arab Emirates",2014,99,99,0
+"United Arab Emirates",2013,98,98,0
+"United Arab Emirates",2012,96,96,0
+"United Arab Emirates",2011,95,95,0
+"United Arab Emirates",2010,94,94,0
+"United Arab Emirates",2009,93,93,0
+"United Arab Emirates",2008,92,92,0
+"United Arab Emirates",2007,92,93,-1
+"United Arab Emirates",2006,92,93,-1
+"United Arab Emirates",2005,92,94,-2
+"United Arab Emirates",2004,94,92,2
+"United Arab Emirates",2003,94,92,2
+"United Arab Emirates",2002,94,92,2
+"United Arab Emirates",2001,94,92,2
+"United Arab Emirates",2000,94,92,2
+"United Kingdom of Great Britain and Northern Ireland",2021,91,87,4
+"United Kingdom of Great Britain and Northern Ireland",2020,91,87,4
+"United Kingdom of Great Britain and Northern Ireland",2019,91,87,4
+"United Kingdom of Great Britain and Northern Ireland",2018,92,88,4
+"United Kingdom of Great Britain and Northern Ireland",2017,92,88,4
+"United Kingdom of Great Britain and Northern Ireland",2016,92,89,3
+"United Kingdom of Great Britain and Northern Ireland",2015,93,89,4
+"United Kingdom of Great Britain and Northern Ireland",2014,93,89,4
+"United Kingdom of Great Britain and Northern Ireland",2013,93,88,5
+"United Kingdom of Great Britain and Northern Ireland",2012,92,87,5
+"United Kingdom of Great Britain and Northern Ireland",2011,90,85,5
+"United Kingdom of Great Britain and Northern Ireland",2010,89,84,5
+"United Kingdom of Great Britain and Northern Ireland",2009,86,79,7
+"United Kingdom of Great Britain and Northern Ireland",2008,86,75,11
+"United Kingdom of Great Britain and Northern Ireland",2007,86,74,12
+"United Kingdom of Great Britain and Northern Ireland",2006,85,75,10
+"United Kingdom of Great Britain and Northern Ireland",2005,82,75,7
+"United Kingdom of Great Britain and Northern Ireland",2004,81,76,5
+"United Kingdom of Great Britain and Northern Ireland",2003,82,77,5
+"United Kingdom of Great Britain and Northern Ireland",2002,85,74,11
+"United Kingdom of Great Britain and Northern Ireland",2001,85,74,11
+"United Kingdom of Great Britain and Northern Ireland",2000,88,76,12
+"United Republic of Tanzania",2021,76,62,14
+"United Republic of Tanzania",2020,84,67,17
+"United Republic of Tanzania",2019,88,72,16
+"United Republic of Tanzania",2018,88,68,20
+"United Republic of Tanzania",2017,90,67,23
+"United Republic of Tanzania",2016,83,63,20
+"United Republic of Tanzania",2015,95,53,42
+"United Republic of Tanzania",2014,97,29,68
+"United Republic of Tanzania",2013,99,0,0
+"United Republic of Tanzania",2012,97,0,0
+"United Republic of Tanzania",2011,93,0,0
+"United Republic of Tanzania",2010,92,0,0
+"United Republic of Tanzania",2009,91,0,0
+"United Republic of Tanzania",2008,88,0,0
+"United Republic of Tanzania",2007,90,0,0
+"United Republic of Tanzania",2006,93,0,0
+"United Republic of Tanzania",2005,91,0,0
+"United Republic of Tanzania",2004,94,0,0
+"United Republic of Tanzania",2003,97,0,0
+"United Republic of Tanzania",2002,89,0,0
+"United Republic of Tanzania",2001,86,0,0
+"United Republic of Tanzania",2000,78,0,0
+"United States of America",2021,91,95,-4
+"United States of America",2020,91,95,-4
+"United States of America",2019,90,95,-5
+"United States of America",2018,92,94,-2
+"United States of America",2017,91,94,-3
+"United States of America",2016,92,94,-2
+"United States of America",2015,92,93,-1
+"United States of America",2014,92,92,0
+"United States of America",2013,92,91,1
+"United States of America",2012,91,91,0
+"United States of America",2011,92,90,2
+"United States of America",2010,92,89,3
+"United States of America",2009,90,88,2
+"United States of America",2008,92,87,5
+"United States of America",2007,92,86,6
+"United States of America",2006,92,86,6
+"United States of America",2005,92,86,6
+"United States of America",2004,93,86,7
+"United States of America",2003,93,86,7
+"United States of America",2002,91,86,5
+"United States of America",2001,91,86,5
+"United States of America",2000,91,85,6
+"Uruguay",2021,96,84,12
+"Uruguay",2020,95,91,4
+"Uruguay",2019,96,99,-3
+"Uruguay",2018,97,91,6
+"Uruguay",2017,96,92,4
+"Uruguay",2016,95,92,3
+"Uruguay",2015,96,93,3
+"Uruguay",2014,96,93,3
+"Uruguay",2013,96,92,4
+"Uruguay",2012,96,0,0
+"Uruguay",2011,95,0,0
+"Uruguay",2010,95,0,0
+"Uruguay",2009,94,0,0
+"Uruguay",2008,95,0,0
+"Uruguay",2007,96,0,0
+"Uruguay",2006,94,0,0
+"Uruguay",2005,95,0,0
+"Uruguay",2004,95,0,0
+"Uruguay",2003,95,0,0
+"Uruguay",2002,95,0,0
+"Uruguay",2001,94,0,0
+"Uruguay",2000,89,0,0
+"Uzbekistan",2021,99,99,0
+"Uzbekistan",2020,99,99,0
+"Uzbekistan",2019,98,99,-1
+"Uzbekistan",2018,96,99,-3
+"Uzbekistan",2017,99,99,0
+"Uzbekistan",2016,99,99,0
+"Uzbekistan",2015,99,99,0
+"Uzbekistan",2014,99,99,0
+"Uzbekistan",2013,97,99,-2
+"Uzbekistan",2012,99,99,0
+"Uzbekistan",2011,99,99,0
+"Uzbekistan",2010,98,54,44
+"Uzbekistan",2009,95,8,87
+"Uzbekistan",2008,98,26,72
+"Uzbekistan",2007,98,44,54
+"Uzbekistan",2006,98,63,35
+"Uzbekistan",2005,99,81,18
+"Uzbekistan",2004,98,99,-1
+"Uzbekistan",2003,99,98,1
+"Uzbekistan",2002,97,97,0
+"Uzbekistan",2001,99,98,1
+"Uzbekistan",2000,99,98,1
+"Vanuatu",2021,50,0,0
+"Vanuatu",2020,78,0,0
+"Vanuatu",2019,80,0,0
+"Vanuatu",2018,75,0,0
+"Vanuatu",2017,80,0,0
+"Vanuatu",2016,84,0,0
+"Vanuatu",2015,76,0,0
+"Vanuatu",2014,90,0,0
+"Vanuatu",2013,84,0,0
+"Vanuatu",2012,79,0,0
+"Vanuatu",2011,75,0,0
+"Vanuatu",2010,70,0,0
+"Vanuatu",2009,65,0,0
+"Vanuatu",2008,61,0,0
+"Vanuatu",2007,56,0,0
+"Vanuatu",2006,52,0,0
+"Vanuatu",2005,53,0,0
+"Vanuatu",2004,55,0,0
+"Vanuatu",2003,56,0,0
+"Vanuatu",2002,58,0,0
+"Vanuatu",2001,59,0,0
+"Vanuatu",2000,61,0,0
+"Venezuela (Bolivarian Republic of)",2021,68,37,31
+"Venezuela (Bolivarian Republic of)",2020,76,28,48
+"Venezuela (Bolivarian Republic of)",2019,93,13,80
+"Venezuela (Bolivarian Republic of)",2018,74,39,35
+"Venezuela (Bolivarian Republic of)",2017,96,59,37
+"Venezuela (Bolivarian Republic of)",2016,88,53,35
+"Venezuela (Bolivarian Republic of)",2015,92,52,40
+"Venezuela (Bolivarian Republic of)",2014,89,50,39
+"Venezuela (Bolivarian Republic of)",2013,85,38,47
+"Venezuela (Bolivarian Republic of)",2012,87,33,54
+"Venezuela (Bolivarian Republic of)",2011,86,26,60
+"Venezuela (Bolivarian Republic of)",2010,79,31,48
+"Venezuela (Bolivarian Republic of)",2009,87,6,81
+"Venezuela (Bolivarian Republic of)",2008,93,0,0
+"Venezuela (Bolivarian Republic of)",2007,87,0,0
+"Venezuela (Bolivarian Republic of)",2006,82,0,0
+"Venezuela (Bolivarian Republic of)",2005,76,0,0
+"Venezuela (Bolivarian Republic of)",2004,80,0,0
+"Venezuela (Bolivarian Republic of)",2003,83,0,0
+"Venezuela (Bolivarian Republic of)",2002,83,0,0
+"Venezuela (Bolivarian Republic of)",2001,98,0,0
+"Venezuela (Bolivarian Republic of)",2000,84,0,0
+"Viet Nam",2021,89,85,4
+"Viet Nam",2020,97,93,4
+"Viet Nam",2019,95,92,3
+"Viet Nam",2018,97,90,7
+"Viet Nam",2017,97,93,4
+"Viet Nam",2016,99,95,4
+"Viet Nam",2015,97,92,5
+"Viet Nam",2014,97,94,3
+"Viet Nam",2013,98,86,12
+"Viet Nam",2012,96,83,13
+"Viet Nam",2011,96,93,3
+"Viet Nam",2010,98,98,0
+"Viet Nam",2009,97,96,1
+"Viet Nam",2008,92,97,-5
+"Viet Nam",2007,83,18,65
+"Viet Nam",2006,93,0,0
+"Viet Nam",2005,95,0,0
+"Viet Nam",2004,97,0,0
+"Viet Nam",2003,93,0,0
+"Viet Nam",2002,96,0,0
+"Viet Nam",2001,98,0,0
+"Viet Nam",2000,97,0,0
+"Yemen",2021,71,52,19
+"Yemen",2020,68,46,22
+"Yemen",2019,67,46,21
+"Yemen",2018,64,46,18
+"Yemen",2017,65,46,19
+"Yemen",2016,70,49,21
+"Yemen",2015,67,41,26
+"Yemen",2014,67,45,22
+"Yemen",2013,70,47,23
+"Yemen",2012,63,40,23
+"Yemen",2011,66,46,20
+"Yemen",2010,68,43,25
+"Yemen",2009,65,38,27
+"Yemen",2008,69,35,34
+"Yemen",2007,71,32,39
+"Yemen",2006,65,26,39
+"Yemen",2005,73,21,52
+"Yemen",2004,74,0,0
+"Yemen",2003,64,0,0
+"Yemen",2002,62,0,0
+"Yemen",2001,72,0,0
+"Yemen",2000,70,0,0
+"Zambia",2021,90,81,9
+"Zambia",2020,96,74,22
+"Zambia",2019,93,66,27
+"Zambia",2018,94,65,29
+"Zambia",2017,96,64,32
+"Zambia",2016,97,58,39
+"Zambia",2015,90,47,43
+"Zambia",2014,85,33,52
+"Zambia",2013,80,0,0
+"Zambia",2012,82,0,0
+"Zambia",2011,83,0,0
+"Zambia",2010,96,0,0
+"Zambia",2009,90,0,0
+"Zambia",2008,87,0,0
+"Zambia",2007,93,0,0
+"Zambia",2006,85,0,0
+"Zambia",2005,85,0,0
+"Zambia",2004,85,0,0
+"Zambia",2003,84,0,0
+"Zambia",2002,84,0,0
+"Zambia",2001,84,0,0
+"Zambia",2000,85,0,0
+"Zimbabwe",2021,85,74,11
+"Zimbabwe",2020,85,74,11
+"Zimbabwe",2019,85,75,10
+"Zimbabwe",2018,88,78,10
+"Zimbabwe",2017,90,78,12
+"Zimbabwe",2016,95,63,32
+"Zimbabwe",2015,86,0,0
+"Zimbabwe",2014,92,0,0
+"Zimbabwe",2013,93,0,0
+"Zimbabwe",2012,97,0,0
+"Zimbabwe",2011,92,0,0
+"Zimbabwe",2010,90,0,0
+"Zimbabwe",2009,76,0,0
+"Zimbabwe",2008,70,0,0
+"Zimbabwe",2007,69,0,0
+"Zimbabwe",2006,68,0,0
+"Zimbabwe",2005,67,0,0
+"Zimbabwe",2004,66,0,0
+"Zimbabwe",2003,68,0,0
+"Zimbabwe",2002,70,0,0
+"Zimbabwe",2001,73,0,0
+"Zimbabwe",2000,75,0,0
